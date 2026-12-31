@@ -381,6 +381,109 @@ html { scroll-behavior:smooth; }
   .constellation-star, .secret-tag { animation:none!important; }
 }
 
+
+
+/* FINAL STABILITY FIX
+   Keep all content and interactions, but remove continuous ambient motion
+   and expensive fixed-layer repaint effects that can cause page flicker. */
+html {
+  scroll-behavior: auto !important;
+}
+.grain {
+  display: none !important;
+  background-image: none !important;
+}
+#sky {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  contain: strict;
+}
+#sky .orb {
+  animation: none !important;
+  filter: none !important;
+  will-change: auto !important;
+  transform: none !important;
+  opacity: .09;
+  border-radius: 50%;
+}
+#sky .orb.a {
+  background: radial-gradient(circle, #a8793e 0%, transparent 68%);
+}
+#sky .orb.b {
+  background: radial-gradient(circle, #a75e5b 0%, transparent 68%);
+}
+#sky .orb.c {
+  background: radial-gradient(circle, #d5a85e 0%, transparent 68%);
+}
+#particles .star {
+  animation: none !important;
+  opacity: .42 !important;
+  transform: none !important;
+}
+#particles .petal {
+  display: none !important;
+  animation: none !important;
+}
+.marquee-track,
+.intro:before,
+.intro:after,
+.hero:before,
+.hero:after,
+.bouquet-gift:before,
+.bouquet-gift:after,
+.bouquet-glow,
+.bouquet-sparkle,
+.bouquet-heart,
+footer .heart {
+  animation: none !important;
+}
+.bouquet-gift:before,
+.bouquet-gift:after {
+  opacity: .45;
+  transform: translate(-50%, -50%);
+}
+.bouquet-glow {
+  opacity: .18;
+}
+.bouquet-sparkle {
+  opacity: .65;
+}
+.bouquet-heart {
+  opacity: .7;
+}
+footer .heart {
+  transform: none !important;
+}
+.nav {
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  transition: transform .28s ease, opacity .28s ease, background-color .28s ease !important;
+}
+.reveal {
+  transition: opacity .55s ease !important;
+  transform: none !important;
+}
+.reveal.visible {
+  transform: none !important;
+}
+@media (prefers-reduced-motion: no-preference) {
+  /* Keep one-shot entrance and click-triggered transitions, but never loop
+     decorative animations indefinitely. */
+  .secret-tag {
+    animation: tagDrop .75s .25s ease-out both !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}
+
 </style>
 </head>
 <body>
@@ -397,7 +500,7 @@ html { scroll-behavior:smooth; }
   <div class="intro-footnote">FOR SHIVANANDHINI & INBAKUMAR · 04 JANUARY 2027</div>
  </div>
 </div>
-<nav class="nav"><a class="brand" href="#home">S <b>✦</b> I</a><div class="nav-right"><div class="navlinks" id="navlinks"><a href="#countdown">The date</a><a href="#chapter">Our chapter</a><a href="#notes">Little things</a><a href="#world">Two skies</a><a href="#constellation">Our stars</a><a href="#someday">Someday, together</a></div><button class="theme-btn" id="theme-btn" aria-label="Toggle colour theme">☼</button><button class="menu-btn" id="menu-btn" aria-label="Open navigation">☰</button></div></nav>
+<nav class="nav"><a class="brand" href="#home">S <b>✦</b> I</a><div class="nav-right"><div class="navlinks" id="navlinks"><a href="#countdown">The date</a><a href="#chapter">Our Love</a><a href="#notes">Little things</a><a href="#world">Two skies</a><a href="#constellation">Our stars</a><a href="#someday">Someday, together</a></div><button class="theme-btn" id="theme-btn" aria-label="Toggle colour theme">☼</button><button class="menu-btn" id="menu-btn" aria-label="Open navigation">☰</button></div></nav>
 <main id="home">
 <header class="hero"><div class="hero-inner"><div class="eyebrow">A thousand miles · two celebrations · one year of Togetherness</div><h1>I love You <br><em>Inba ♡ </em></h1><div class="hero-bottom"><p class="hero-copy">Happy new year and First year Love Anniversary Pattuu ma ♡ Its a new year beginning, and This is another chapter of the love we chose on January 4 and continues...</p><div class="hero-meta">01.01.2027 · A fresh beginning<br>04.01.2027 · Our first love anniversary<br>Two reasons to celebrate us</div></div></div><div class="scroll-cue"><i></i>Let's Celebrate...</div></header>
 <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>one new year and one more year of us ✦</span><span>somewhere between us ✦</span><span>always choosing you ✦</span><span>one new year and one more year of us ✦</span><span>somewhere between us ✦</span></div></div>
@@ -611,7 +714,7 @@ function petal(){
 for(let i=0;i<8;i++)setTimeout(petal,i*900);
 function managePetals(){
  if(document.hidden){if(petalTimer){clearInterval(petalTimer);petalTimer=null;}return;}
- if(!petalTimer)petalTimer=setInterval(petal,2800);
+ if(petalTimer){clearInterval(petalTimer);petalTimer=null;}
 }
 document.addEventListener('visibilitychange',managePetals);managePetals();
 // Two live countdowns: New Year 2027 and our anniversary, both in India Standard Time.
@@ -695,6 +798,7 @@ $('#secret-letter-close').addEventListener('click',closeSecretLetter);
 secretOverlay.addEventListener('click',e=>{if(e.target===secretOverlay)closeSecretLetter()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&secretOverlay.classList.contains('open'))closeSecretLetter();});
 
+// Gentle scroll reveals.
 const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 </script>
 </body></html>
