@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#260d1b"><meta name="description" content="A little universe made for Shivanandhini and Inbakumar — across time zones, into forever.">
+<title>First Anniversary</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#fff5e9;--muted:#d7b9b0;--bg:#260d1b;--bg2:#431329;--panel:#50172f;--line:rgba(255,211,139,.25);--accent:#ffd36f;--accent2:#ff7c82;--gold:#ffcf67;--paper:#fbf4e9;--paperink:#35232b;--shadow:0 28px 90px rgba(0,0,0,.28);--serif:'Cormorant Garamond',serif;--sans:'DM Sans',sans-serif}
+html[data-theme="light"]{--ink:#3d1728;--muted:#80616a;--bg:#fff3e4;--bg2:#ffe1ce;--panel:#fffaf4;--line:rgba(130,54,69,.18);--accent:#a95a38;--accent2:#d34f67;--gold:#a87525;--paper:#fffaf2;--paperink:#35232b;--shadow:0 28px 90px rgba(77,49,35,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);overflow-x:hidden;transition:background .5s,color .5s}button,a{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}::selection{background:var(--accent);color:#11152b}
+#sky,#particles,.grain{position:fixed;inset:0;pointer-events:none}.grain{z-index:20;opacity:.08;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E")}.orb{position:absolute;width:50vw;height:50vw;min-width:360px;min-height:360px;border-radius:50%;filter:blur(75px);opacity:.18;animation:floatOrb 24s ease-in-out infinite alternate}.orb.a{background:#a8793e;top:-25%;left:-18%}.orb.b{background:#a75e5b;right:-20%;top:40%;animation-delay:-8s}.orb.c{background:#d5a85e;left:30%;bottom:-40%;animation-delay:-14s}@keyframes floatOrb{to{transform:translate(18vw,12vh) scale(1.22) rotate(25deg)}}
+.star{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;opacity:.7;animation:twinkle 3s ease-in-out infinite alternate}@keyframes twinkle{to{opacity:.12;transform:scale(.45)}}.petal{position:absolute;bottom:-35px;width:10px;height:18px;border-radius:100% 0 100% 0;background:linear-gradient(145deg,#f0d49a,#c98578);opacity:0;filter:drop-shadow(0 0 8px #c7b5ff);animation:rise linear forwards}@keyframes rise{12%{opacity:.7}100%{transform:translate(var(--drift),-115vh) rotate(var(--spin));opacity:0}}
+/* cinematic invitation */
+.intro{position:fixed;inset:0;z-index:50;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 48%,#273568 0,#101936 42%,#070b19 100%);transition:opacity 1.1s ease,visibility 1.1s}.intro:before,.intro:after{content:"";position:absolute;width:min(80vw,760px);aspect-ratio:1;border:1px solid #d9d5ff24;border-radius:50%;animation:ring 18s linear infinite}.intro:after{width:min(62vw,580px);animation-direction:reverse;border-style:dashed;opacity:.6}@keyframes ring{to{transform:rotate(360deg)}}.intro.hide{opacity:0;visibility:hidden}.intro-content{position:relative;z-index:2;text-align:center;width:min(90%,620px);padding:30px}.intro-kicker{font-size:.65rem;letter-spacing:.38em;text-transform:uppercase;color:#d7d0ff}.envelope-scene{height:260px;display:grid;place-items:center;perspective:1000px;margin:8px auto 0}.envelope{width:clamp(210px,34vw,300px);height:174px;position:relative;transform:translateY(24px) scale(.82);opacity:0;animation:envelopeArrive 1.5s cubic-bezier(.2,.8,.2,1) .5s forwards;filter:drop-shadow(0 25px 35px #03071888)}@keyframes envelopeArrive{to{opacity:1;transform:translateY(0) scale(1)}}.env-back{position:absolute;inset:0;background:linear-gradient(145deg,#e4d9ff,#aabcf3);border-radius:10px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}.env-front{position:absolute;inset:0;background:linear-gradient(145deg,#c6b9f5,#879edb);clip-path:polygon(0 100%,50% 43%,100% 100%);border-radius:0 0 10px 10px;z-index:4}.env-flap{position:absolute;inset:0;background:linear-gradient(145deg,#f1eaff,#b7b9f0);clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top;z-index:5;animation:flapOpen 1.2s cubic-bezier(.2,.7,.2,1) 2.1s forwards}.env-letter{position:absolute;left:8%;right:8%;height:135px;bottom:9px;background:#fffaf7;border-radius:5px;z-index:2;display:grid;place-items:center;color:#344064;font:italic 1.25rem var(--serif);box-shadow:0 3px 15px #18234c33;animation:letterRise 1.25s ease 2.65s forwards}.seal{position:absolute;z-index:7;left:50%;top:57%;transform:translate(-50%,-50%);width:42px;height:42px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff0d7,#b88fbc 70%);display:grid;place-items:center;color:#563f78;font-size:1.15rem;box-shadow:0 0 28px #e4c9ff88;animation:sealFade .5s ease 2.1s forwards}@keyframes flapOpen{to{transform:rotateX(180deg);z-index:1}}@keyframes letterRise{to{transform:translateY(-88px)}}@keyframes sealFade{to{opacity:0;transform:translate(-50%,-80%) scale(.3)}}.intro-title{font:500 clamp(2.5rem,7vw,5.6rem)/1.02 var(--serif);letter-spacing:-.045em;color:#fff;margin:0;opacity:0;transform:translateY(22px);animation:titleIn 1.2s ease 3.45s forwards}.intro-title em{color:#d7c8ff}.intro-copy{color:#c5cce7;letter-spacing:.12em;text-transform:uppercase;font-size:.65rem;margin:18px 0 28px;opacity:0;animation:fadeIn 1s ease 4s forwards}.enter-btn{opacity:0;animation:fadeIn 1s ease 4.25s forwards;border:1px solid #d8d2ff77;color:#fff;background:#ffffff0d;border-radius:40px;padding:14px 26px;letter-spacing:.12em;text-transform:uppercase;font-size:.68rem;backdrop-filter:blur(10px);transition:.3s}.enter-btn:hover{background:#d8ceff;color:#151b38;box-shadow:0 0 35px #b6a5ff66}@keyframes titleIn{to{opacity:1;transform:translateY(0)}}@keyframes fadeIn{to{opacity:1}}
+/* navigation */
+.nav{position:fixed;z-index:30;top:0;left:0;right:0;padding:18px 6vw;display:flex;justify-content:space-between;align-items:center;background:linear-gradient(var(--bg)ee,transparent);backdrop-filter:blur(12px)}.brand{font-size:.9rem;font-weight:800;letter-spacing:.18em}.brand b{color:var(--accent);font-weight:500}.nav-right{display:flex;align-items:center;gap:28px}.navlinks{display:flex;gap:24px}.navlinks a,.theme-btn{font-size:.65rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);transition:.25s}.navlinks a:hover{color:var(--accent)}.theme-btn{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:30px;padding:10px 14px;min-height:40px}.menu-btn{display:none;background:none;border:0;color:var(--ink);font-size:1.4rem}
+/* shared */
+main{position:relative;z-index:2}.hero{min-height:100svh;display:flex;align-items:center;position:relative;padding:150px 9vw 100px;overflow:hidden}.hero:after{content:"";position:absolute;width:min(68vw,780px);aspect-ratio:1;border:1px solid var(--line);border-radius:50%;right:-14%;top:8%;box-shadow:0 0 100px #9c8aff12,inset 0 0 100px #9c8aff0b}.hero-inner{max-width:950px;position:relative;z-index:2}.eyebrow,.kicker{font-size:.65rem;letter-spacing:.3em;text-transform:uppercase;color:var(--accent2)}.hero h1{font:500 clamp(4rem,10.5vw,10rem)/.91 var(--serif);letter-spacing:-.065em;margin:30px 0 26px}.hero h1 em{color:var(--accent);font-weight:500}.hero-bottom{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;max-width:800px}.hero-copy{max-width:430px;color:var(--muted);line-height:1.9;font-size:.94rem}.hero-meta{font-size:.66rem;line-height:1.9;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);text-align:right}.scroll-cue{position:absolute;bottom:36px;left:9vw;display:flex;gap:14px;align-items:center;color:var(--muted);font-size:.62rem;letter-spacing:.2em;text-transform:uppercase}.scroll-cue i{height:1px;width:50px;background:var(--accent)}
+.marquee{overflow:hidden;border-block:1px solid var(--line);padding:17px 0;color:var(--accent);font:italic 1.05rem var(--serif);letter-spacing:.12em;white-space:nowrap}.marquee-track{display:inline-block;animation:marquee 32s linear infinite}.marquee span{padding:0 34px}@keyframes marquee{to{transform:translateX(-50%)}}
+section.content-section{padding:125px 9vw;position:relative}.section-top{display:grid;grid-template-columns:.7fr 1.3fr;gap:8vw;align-items:start;margin-bottom:56px}.section-index{font-size:.68rem;color:var(--accent);letter-spacing:.24em;text-transform:uppercase;padding-top:14px}.section-title{font:500 clamp(2.8rem,6vw,5.8rem)/1 var(--serif);letter-spacing:-.045em;margin:0}.section-desc{color:var(--muted);line-height:1.9;max-width:510px;margin:22px 0 0;font-size:.9rem}
+/* countdown */
+.count-section{background:var(--bg2)}.count-wrap{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center}.count-label{color:var(--muted);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase}.count-grid{display:flex;gap:12px}.count-cell{width:clamp(74px,10vw,116px);padding:19px 8px;border:1px solid var(--line);border-radius:14px;text-align:center;background:var(--panel)}.count-cell strong{font:500 clamp(1.8rem,4vw,3rem) var(--serif);display:block;color:var(--accent2);font-variant-numeric:tabular-nums}.count-cell span{font-size:.57rem;letter-spacing:.17em;text-transform:uppercase;color:var(--muted)}.count-caption{color:var(--gold);font:italic 1rem var(--serif);margin-top:18px}
+/* timeline */
+.timeline{max-width:950px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.moment{background:var(--bg);padding:30px 28px;min-height:235px;position:relative;transition:background .4s}.moment:hover{background:var(--panel)}.moment .n{font-size:.62rem;letter-spacing:.2em;color:var(--accent)}.moment .symbol{font-size:1.7rem;margin:26px 0 15px;color:var(--gold)}.moment h3{font:500 1.5rem var(--serif);margin:0 0 10px}.moment p{color:var(--muted);font-size:.82rem;line-height:1.8;margin:0}
+/* calendar */
+.date-section{background:var(--bg2)}.date-layout{display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:center}.calendar-card{background:var(--paper);color:var(--paperink);padding:34px;border-radius:8px;box-shadow:var(--shadow);max-width:530px;width:100%;justify-self:center}.cal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px}.cal-head h3{font:500 2rem var(--serif);margin:0}.cal-head span{font-size:.58rem;letter-spacing:.18em;color:#8b83a2}.week,.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center}.week span{font-size:.58rem;color:#9294a5;padding:9px 0}.day{border:0;background:transparent;color:#303650;border-radius:50%;aspect-ratio:1;font-size:.83rem;position:relative;transition:.25s}.day:hover{background:#ece8f8}.day.blank{pointer-events:none}.day.special{background:#7765b6;color:#fff;box-shadow:0 7px 18px #7765b655}.day.special:after{content:'✦';position:absolute;bottom:-4px;left:0;right:0;font-size:.52rem;color:#c4a7e8}.date-story{padding:10px 0}.date-number{font:500 clamp(6rem,12vw,10rem)/.8 var(--serif);color:var(--accent);letter-spacing:-.08em}.date-story h3{font:500 2rem var(--serif);margin:22px 0 12px}.date-story p{color:var(--muted);line-height:1.9;font-size:.9rem;max-width:440px}.date-story .micro{font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+/* notes */
+.notes-section{background:var(--bg)}.note-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.note{min-height:230px;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:24px;text-align:left;position:relative;overflow:hidden;transition:transform .35s,border-color .35s;display:flex;flex-direction:column;justify-content:space-between}.note:before{content:"";position:absolute;width:130px;height:130px;border-radius:50%;background:var(--accent);filter:blur(65px);opacity:.12;right:-45px;top:-50px}.note:hover{transform:translateY(-7px);border-color:var(--accent)}.note .num{font-size:.6rem;letter-spacing:.2em;color:var(--accent)}.note .icon{font-size:1.5rem;color:var(--gold)}.note strong{font:500 1.35rem var(--serif);position:relative}.note p{font-size:.8rem;line-height:1.8;color:var(--muted);margin:12px 0 0;display:none;position:relative}.note.open p{display:block;animation:fadeIn .5s}.note.open{background:var(--bg2)}.notes-foot{margin-top:22px;text-align:right;color:var(--muted);font-size:.65rem;letter-spacing:.15em;text-transform:uppercase}
+/* world clock */
+.world-section{background:var(--bg2)}.world-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:8vw;align-items:center}.orbit{width:min(34vw,360px);aspect-ratio:1;border:1px solid var(--line);border-radius:50%;margin:auto;position:relative;display:grid;place-items:center;box-shadow:0 0 80px #8e80ff13,inset 0 0 80px #8e80ff0c}.orbit:before,.orbit:after{content:"";position:absolute;border:1px dashed var(--line);border-radius:50%;inset:12%}.orbit:after{inset:27%;border-style:solid}.orbit-core{font:italic 2.2rem var(--serif);color:var(--accent)}.orbit-dot{position:absolute;width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 20px var(--gold);top:13%;left:25%}.clock-stack{display:grid;gap:14px}.clock-card{padding:25px 28px;border:1px solid var(--line);background:var(--panel);display:grid;grid-template-columns:1fr auto;align-items:center}.clock-card .place{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}.clock-card h3{font:500 1.35rem var(--serif);margin:7px 0 0}.clock-card time{font:500 clamp(1.5rem,3.5vw,2.5rem) var(--serif);color:var(--accent2);font-variant-numeric:tabular-nums}.clock-card small{display:block;color:var(--muted);text-align:right;font-size:.65rem;margin-top:4px}
+/* letter */
+.letter-section{background:var(--bg)}.letter-card{max-width:800px;margin:auto;padding:clamp(30px,7vw,70px);background:var(--paper);color:var(--paperink);box-shadow:var(--shadow);position:relative}.letter-card:before{content:"";position:absolute;inset:12px;border:1px solid #e3dced;pointer-events:none}.letter-top{display:flex;justify-content:space-between;gap:20px;color:#887da7;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase}.letter-card h3{font:500 clamp(2rem,4vw,3.3rem) var(--serif);margin:40px 0 24px}.letter-card p{font:1rem/2 var(--serif);color:#596078;max-width:620px}.letter-sign{font:italic 1.3rem var(--serif);margin-top:26px}.letter-btn{margin-top:22px;border:0;background:#252e52;color:white;border-radius:40px;padding:14px 24px;min-height:48px;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase}.future-message{display:none;margin-top:25px;padding-top:22px;border-top:1px solid #e5dfeb;font:italic 1.1rem/1.9 var(--serif);color:#71618e}.future-message.show{display:block;animation:fadeIn .6s}
+footer{padding:90px 20px 55px;text-align:center;background:var(--bg);position:relative;z-index:2}footer .heart{font-size:2rem;color:var(--accent);animation:heartbeat 2s infinite}footer h2{font:italic 2rem var(--serif);font-weight:500;margin:20px 0 12px}footer p{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}@keyframes heartbeat{50%{transform:scale(1.18)}}.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);background:var(--paper);color:var(--paperink);padding:13px 20px;border-radius:30px;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;font-size:.78rem;white-space:nowrap}.toast.show{opacity:1;transform:translate(-50%,0)}.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}.reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:850px){.navlinks{display:none}.menu-btn{display:block}.nav-right{gap:12px}.navlinks.open{display:flex;position:absolute;top:70px;left:5vw;right:5vw;background:var(--panel);padding:22px;border:1px solid var(--line);border-radius:14px;flex-direction:column}.hero{padding-inline:7vw}.hero:after{right:-40%;top:20%}.hero-bottom{display:block}.hero-meta{text-align:left;margin-top:24px}.section-top{grid-template-columns:1fr;gap:18px}.count-wrap{grid-template-columns:1fr}.count-grid{justify-content:flex-start}.timeline{grid-template-columns:1fr}.moment{min-height:180px}.date-layout,.world-layout{grid-template-columns:1fr}.date-story{order:-1}.date-number{font-size:7rem}.note-grid{grid-template-columns:repeat(2,1fr)}.orbit{width:min(70vw,330px)}.world-layout{gap:45px}}
+@media(max-width:520px){.nav{padding:15px 5vw}.hero{min-height:90svh;padding-top:130px}.hero h1{font-size:clamp(3.7rem,17vw,6rem)}section.content-section{padding:85px 6vw}.count-grid{gap:7px}.count-cell{width:calc(25% - 5px);padding:16px 3px}.count-cell strong{font-size:1.8rem}.count-cell span{font-size:.49rem}.calendar-card{padding:20px}.week,.days{gap:3px}.day{font-size:.74rem}.note-grid{gap:8px}.note{padding:17px;min-height:205px}.note strong{font-size:1.16rem}.clock-card{padding:19px;grid-template-columns:1fr}.clock-card time{margin-top:12px}.clock-card small{text-align:left}.letter-top{font-size:.5rem}.intro:before{width:100vw}.intro:after{width:78vw}.envelope-scene{height:230px}.toast{max-width:90vw;white-space:normal;text-align:center}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
+
+/* NEW IDENTITY — velvet wine, rosewater and champagne */
+:root{--ink:#fff4ef;--muted:#cbb8bd;--bg:#170d17;--bg2:#24131f;--panel:#301b2a;--line:rgba(255,220,211,.16);--accent:#e7a0a4;--accent2:#f0c88f;--gold:#e9c99f;--paper:#fff8f2;--paperink:#39242e;--shadow:0 30px 100px rgba(0,0,0,.3);--serif:'Cormorant Garamond',Georgia,serif;--sans:'DM Sans',sans-serif}
+html[data-theme="light"]{--ink:#39242e;--muted:#79656b;--bg:#fbf3ef;--bg2:#f2e4df;--panel:#fffaf7;--line:rgba(85,49,61,.14);--accent:#a94f68;--accent2:#9c704c;--gold:#9a6a43;--paper:#fffaf7;--paperink:#39242e;--shadow:0 28px 90px rgba(91,50,64,.12)}
+.orb.a{background:#9e4568}.orb.b{background:#c58a61}.orb.c{background:#e7a0a4}
+.petal{background:linear-gradient(145deg,#ffe4d8,#c87991);filter:drop-shadow(0 0 8px #f0b7a8)}
+.intro{background:radial-gradient(ellipse at 50% 48%,#653047 0,#2c1728 43%,#120b15 100%)}
+.intro:before,.intro:after{border-color:#f3d8c52b}
+.intro-kicker{color:#f5d5c1}
+.env-back{background:linear-gradient(145deg,#f8dfce,#c77c89)}.env-front{background:linear-gradient(145deg,#dca0a0,#9d536e)}.env-flap{background:linear-gradient(145deg,#fff0df,#d99da4)}
+.env-letter{font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:#583342}.seal{background:radial-gradient(circle at 35% 30%,#fff0d7,#c37c78 70%);color:#653047;box-shadow:0 0 28px #f2c5a588}
+.intro-title{font-family:'Cormorant Garamond',serif;font-weight:600;letter-spacing:-.035em}.intro-title em{font-family:'Great Vibes',cursive;font-weight:400;font-size:1.12em;color:#f0c69c;letter-spacing:0}
+.hero h1,.section-title{font-family:'Cormorant Garamond',serif;font-weight:600;letter-spacing:-.035em}.hero h1 em{font-family:'Great Vibes',cursive;font-size:1.08em;color:var(--accent2);font-weight:400;letter-spacing:0}.section-title{font-weight:600}.moment h3,.date-story h3,.letter-card h3{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:600}
+.count-section{background:var(--bg2)}.count-grid{gap:10px}.count-cell{border-radius:4px;border-color:var(--line);background:var(--panel)}.count-cell strong{color:var(--accent2);font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3.2rem)}
+.marquee{color:var(--accent2)}.section-index,.eyebrow,.kicker{color:var(--accent)}.hero:after{box-shadow:0 0 100px #c77c8912,inset 0 0 100px #c77c890b}
+.dual-counts{display:grid;grid-template-columns:1fr 1fr;gap:18px}.occasion-card{position:relative;overflow:hidden;padding:30px;border:1px solid var(--line);background:var(--panel);min-height:230px}.occasion-card:after{content:'';position:absolute;width:190px;height:190px;border:1px solid var(--line);border-radius:50%;right:-72px;bottom:-105px;box-shadow:0 0 0 20px rgba(255,255,255,.015),0 0 0 42px rgba(255,255,255,.012)}.occasion-card.newyear{background:linear-gradient(135deg,var(--panel),#5a3540)}html[data-theme="light"] .occasion-card.newyear{background:linear-gradient(135deg,#fffaf7,#f2dcd3)}.occasion-card.anniversary{background:linear-gradient(135deg,var(--panel),#48283a)}html[data-theme="light"] .occasion-card.anniversary{background:linear-gradient(135deg,#fffaf7,#eedce2)}.occasion-tag{font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--accent2)}.occasion-card h3{font:600 2.2rem 'Cormorant Garamond',serif;margin:14px 0 4px}.occasion-date{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}.occasion-timer{display:flex;gap:15px;margin-top:24px;position:relative;z-index:1}.occasion-timer b{font:600 1.7rem 'Cormorant Garamond',serif;color:var(--accent2);display:block}.occasion-timer small{font-size:.52rem;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}.occasion-line{margin-top:18px;font:italic 1.05rem 'Cormorant Garamond',serif;color:var(--gold)}
+@media(max-width:700px){.dual-counts{grid-template-columns:1fr}.occasion-card{min-height:210px}.occasion-timer{gap:12px}}
+
+/* BRIGHTER LOVE — rose, guava, peach and champagne */
+:root{--ink:#fff8f4;--muted:#ddc4c5;--bg:#210d20;--bg2:#35152d;--panel:#482039;--line:rgba(255,226,216,.22);--accent:#ff9eae;--accent2:#ffd18d;--gold:#ffd6a0;--shadow:0 30px 100px rgba(20,4,20,.34)}
+html[data-theme="light"]{--ink:#432438;--muted:#866674;--bg:#fff5ef;--bg2:#ffe8e0;--panel:#fffaf7;--line:rgba(115,55,77,.17);--accent:#d94f78;--accent2:#b66b45;--gold:#a85c43;--shadow:0 28px 90px rgba(126,55,75,.13)}
+.orb.a{background:#ff5d87;opacity:.24}.orb.b{background:#ffb16e;opacity:.22}.orb.c{background:#d66aa6;opacity:.2}
+.petal{background:linear-gradient(145deg,#fff0c9,#ff789d);filter:drop-shadow(0 0 10px #ff9eb8)}
+.intro{background:radial-gradient(ellipse at 50% 48%,#a13b60 0,#4b1c3c 43%,#1b0b20 100%)}
+.intro:before,.intro:after{border-color:#ffe0cb55}
+.env-back{background:linear-gradient(145deg,#fff0cf,#ff9eae)}.env-front{background:linear-gradient(145deg,#ffb0a6,#d64c79)}.env-flap{background:linear-gradient(145deg,#fff7e8,#ffb4b8)}
+.seal{background:radial-gradient(circle at 35% 30%,#fff4ce,#ed7892 70%);color:#702341;box-shadow:0 0 38px #ffd18d99}
+.intro.opening .envelope{animation:envelopeBloom 1.65s cubic-bezier(.16,.82,.2,1) forwards;z-index:10}
+.intro.opening .env-flap{animation:flapOpen .8s cubic-bezier(.2,.7,.2,1) forwards}
+.intro.opening .env-letter{animation:letterRise .9s ease .15s forwards}
+.intro.opening .intro-title,.intro.opening .intro-copy,.intro.opening .intro-kicker,.intro.opening .enter-btn{opacity:0;transition:opacity .25s}
+@keyframes envelopeBloom{0%{transform:translateY(0) scale(1);opacity:1}45%{transform:translateY(-8px) scale(1.55);filter:drop-shadow(0 0 70px #ffd18d)}100%{transform:translateY(-10px) scale(7.5);opacity:0;filter:drop-shadow(0 0 120px #ff9eae)}}
+.intro.opening:before{animation:ring 1.5s ease-out forwards;transform:scale(2.2);opacity:0}
+.date-night-panel{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:clamp(24px,5vw,58px);background:linear-gradient(135deg,var(--panel),#78334e);border:1px solid var(--line);position:relative;overflow:hidden}
+html[data-theme="light"] .date-night-panel{background:linear-gradient(135deg,#fffaf7,#f8d9d5)}
+.date-night-copy .micro,.date-result>span{font-size:.62rem;letter-spacing:.2em;color:var(--accent2)}.date-night-copy h3{font:600 clamp(2rem,4vw,3.6rem)/1.04 'Cormorant Garamond',serif;margin:18px 0}.date-night-copy p,.date-result p{color:var(--muted);line-height:1.8;font-size:.9rem}.mood-picks{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}.mood,.date-generate{border:1px solid var(--line);background:#ffffff0b;color:var(--ink);padding:12px 15px;border-radius:30px;font-size:.72rem;min-height:44px;transition:.25s}.mood.active,.mood:hover,.date-generate{background:var(--accent);border-color:var(--accent);color:#421b30}.date-generate{font-weight:700;padding-inline:22px}.date-result{align-self:stretch;min-height:270px;padding:30px;background:rgba(255,244,237,.1);border:1px solid #fff5ed30;display:flex;flex-direction:column;justify-content:center}.result-star{font-size:2.5rem;color:var(--accent2);margin-bottom:18px}.date-result h4{font:600 clamp(1.7rem,3vw,2.5rem)/1.1 'Cormorant Garamond',serif;margin:13px 0}.result-foot{font-size:.55rem;letter-spacing:.18em;color:var(--accent2);margin-top:24px}
+.wish-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.wish{min-height:160px;border:1px solid var(--line);background:var(--panel);color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;transition:transform .3s,background .3s;cursor:pointer}.wish:hover,.wish.active{transform:translateY(-7px);background:linear-gradient(145deg,var(--panel),#87425b)}.wish span,.wish small{font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}.wish b{font-size:2rem;color:var(--accent2);text-shadow:0 0 22px #ff9eae66}.wish-reveal{margin-top:22px;min-height:70px;padding:22px 26px;border-left:2px solid var(--accent);background:var(--panel);color:var(--ink);font:italic 1.35rem 'Cormorant Garamond',serif;display:flex;align-items:center}
+@media(max-width:850px){.date-night-panel{grid-template-columns:1fr}.wish-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:520px){.wish-grid{grid-template-columns:repeat(2,1fr)}.wish{min-height:135px}.date-night-panel{padding:22px}.date-result{min-height:240px;padding:22px}}
+
+
+/* New antique-gold / mulberry / porcelain art direction */
+.orb.a{background:#b78a45}.orb.b{background:#a75e5b}.orb.c{background:#d6ad70}
+.star{background:#ffe7b6}
+.petal{background:linear-gradient(145deg,#f2d99e,#c98578);filter:drop-shadow(0 0 8px #e2bd7255)}
+.hero h1,.section-title{font-family:'Cormorant Garamond',serif}
+.hero h1 em,.section-title em{color:var(--accent);font-family:'Great Vibes',cursive;font-weight:400;letter-spacing:0}
+.navlinks a:hover{color:var(--accent)}
+/* A calmer envelope: one clear opening motion, then a soft full-screen light dissolve. */
+.intro{background:radial-gradient(ellipse at 50% 43%,#67434a 0,#392630 43%,#21151d 100%)}
+.intro:before{border-color:#e6c77b30}
+.intro:after{border-color:#e6c77b20}
+.intro-kicker{color:#f0d59c}
+.envelope-scene{height:230px}
+.envelope{width:clamp(220px,34vw,300px);height:176px;transform:translateY(14px) scale(.9);opacity:0;animation:envelopeArrive 1s cubic-bezier(.2,.8,.2,1) .25s forwards;filter:drop-shadow(0 22px 35px #10080b99)}
+.env-back{background:linear-gradient(145deg,#f4dfb5,#d4a85e)}
+.env-front{background:linear-gradient(145deg,#d6a65c,#a96e48)}
+.env-flap{background:linear-gradient(145deg,#faedcf,#dfbd79);animation:none;transform:rotateX(0)}
+.env-letter{height:125px;background:#fff9ed;color:#65434a;font-family:'Cormorant Garamond',serif;font-size:1.45rem;animation:none;transform:translateY(0)}
+.seal{background:radial-gradient(circle at 35% 30%,#fff0c8,#b77b52 78%);color:#4a2630;box-shadow:0 0 24px #e9c77f66;animation:none}
+.intro-title{font-family:'Cormorant Garamond',serif}
+.intro-title em{color:#e9c77f;font-family:'Great Vibes',cursive;font-weight:400}
+.intro-copy{color:#eadbc8}
+.enter-btn{border-color:#e9c77f88;background:#e9c77f12}
+.enter-btn:hover{background:#e9c77f;color:#2b1b22;box-shadow:0 0 32px #e9c77f55}
+.intro.opening .env-flap{animation:cleanFlap .75s cubic-bezier(.2,.7,.2,1) forwards}
+.intro.opening .env-letter{animation:cleanLetter .8s cubic-bezier(.2,.7,.2,1) .12s forwards}
+.intro.opening .seal{animation:cleanSeal .35s ease forwards}
+.intro.opening .intro-content{animation:introContentOut .85s ease 1s forwards}
+.intro.opening:after{animation:goldBloom 1.25s ease .55s forwards}
+@keyframes cleanFlap{to{transform:rotateX(180deg);z-index:1}}
+@keyframes cleanLetter{to{transform:translateY(-72px)}}
+@keyframes cleanSeal{to{opacity:0;transform:translate(-50%,-75%) scale(.4)}}
+@keyframes introContentOut{to{opacity:0;transform:scale(1.025)}}
+@keyframes goldBloom{0%{opacity:.6;transform:scale(.8);border-color:#f4d58e33}100%{opacity:0;transform:scale(2.2);border-color:#f4d58e00}}
+.intro.opening .envelope{animation:envelopeStill 1.2s ease forwards}
+@keyframes envelopeStill{0%{transform:translateY(14px) scale(.9);opacity:1}55%{transform:translateY(0) scale(1.05);opacity:1}100%{transform:translateY(-8px) scale(1.14);opacity:0}}
+.intro.hide{opacity:0;visibility:hidden;transition:opacity .8s ease,visibility .8s}
+.someday-section{background:linear-gradient(180deg,var(--bg),var(--bg2) 52%,var(--bg))}
+.someday-intro{display:flex;align-items:center;justify-content:center;gap:25px;text-align:center;margin:12px auto 42px;color:var(--muted);font:1.15rem/1.55 'Cormorant Garamond',serif}
+.someday-intro p{margin:0}.someday-intro i{color:var(--accent);font-size:1.25rem}.someday-ornament{color:var(--gold);font-size:1.1rem}
+.dream-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.dream-card{min-height:285px;padding:23px 21px;text-align:left;border:1px solid var(--line);background:linear-gradient(155deg,var(--panel),color-mix(in srgb,var(--panel),var(--accent) 9%));color:var(--ink);display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;position:relative;overflow:hidden;transition:transform .35s,border-color .35s,background .35s;isolation:isolate}
+.dream-card:before{content:"";position:absolute;inset:auto -20% -48% 20%;height:180px;border-radius:50%;background:radial-gradient(circle,#d9b56b28,transparent 70%);z-index:-1;transition:transform .45s}
+.dream-card:hover,.dream-card.active{transform:translateY(-7px);border-color:var(--gold);background:linear-gradient(155deg,var(--panel),color-mix(in srgb,var(--panel),var(--accent) 16%))}
+.dream-card:hover:before,.dream-card.active:before{transform:scale(1.5)}
+.dream-no,.dream-card small,.dream-reveal-kicker{font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dream-symbol{font-size:2rem;color:var(--gold);align-self:center;margin:14px 0;text-shadow:0 0 24px #e2bd7244}
+.dream-card strong{font:600 clamp(1.35rem,2.4vw,1.9rem)/1.08 'Cormorant Garamond',serif;letter-spacing:-.02em}
+.dream-card small{margin-top:18px;color:var(--accent)}
+.dream-reveal{margin:25px auto 0;max-width:760px;min-height:175px;padding:30px 34px;border:1px solid var(--line);background:linear-gradient(120deg,var(--panel),transparent);text-align:center;transition:border-color .3s}
+.dream-reveal h3{font:500 clamp(1.7rem,4vw,2.5rem)/1.1 'Cormorant Garamond',serif;color:var(--gold);margin:13px 0 8px}
+.dream-reveal p{max-width:560px;margin:0 auto;color:var(--muted);line-height:1.8}
+html[data-theme="light"] .intro{background:radial-gradient(ellipse at 50% 43%,#8e6260 0,#5d3d43 43%,#35232b 100%)}
+@media(max-width:850px){.dream-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.dream-grid{grid-template-columns:1fr 1fr;gap:9px}.dream-card{min-height:235px;padding:17px 14px}.dream-card strong{font-size:1.35rem}.someday-intro{gap:12px;font-size:1rem}.dream-reveal{padding:24px 18px}}
+@media(prefers-reduced-motion:reduce){.intro:before,.intro:after,.orb,.star,.petal{animation:none!important}.intro.opening .env-flap,.intro.opening .env-letter,.intro.opening .envelope{animation-duration:.01ms!important}}
+
+
+/* IMMERSIVE EDITION — ruby velvet, molten gold, coral light */
+:root{--serif:'Cormorant Garamond',serif}
+.orb.a{background:#ffb43e;opacity:.24}.orb.b{background:#ff496d;opacity:.2}.orb.c{background:#d86d4f;opacity:.19}
+.star{background:#fff0b5;box-shadow:0 0 8px #ffcf67}
+.petal{width:12px;height:19px;background:linear-gradient(145deg,#ffe39a,#ff7187);filter:drop-shadow(0 0 9px #ff9b6b)}
+.hero{position:relative;isolation:isolate;background:radial-gradient(ellipse at 72% 34%,#7a203d77,transparent 40%),radial-gradient(ellipse at 18% 75%,#c56b3440,transparent 34%)}
+.hero:before{content:"";position:absolute;inset:12% 8%;border:1px solid #ffcf6740;border-radius:48% 52% 44% 56%;transform:rotate(-12deg);animation:heroHalo 16s ease-in-out infinite alternate;pointer-events:none;z-index:-1}
+.hero:after{content:"";position:absolute;right:10%;top:17%;width:clamp(120px,22vw,280px);aspect-ratio:1;border-radius:0;background:radial-gradient(circle at 35% 35%,#fff4c9 0,#ffc65a 24%,#ff775f 48%,#8b2146 76%);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 480'%3E%3Cpath d='M256 456C224 426 24 274 24 150 24 66 83 16 157 16c45 0 79 23 99 59 20-36 54-59 99-59 74 0 133 50 133 134 0 124-200 276-232 306Z' fill='black'/%3E%3C/svg%3E") center/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 480'%3E%3Cpath d='M256 456C224 426 24 274 24 150 24 66 83 16 157 16c45 0 79 23 99 59 20-36 54-59 99-59 74 0 133 50 133 134 0 124-200 276-232 306Z' fill='black'/%3E%3C/svg%3E") center/100% 100% no-repeat;filter:drop-shadow(0 0 60px #ffb43e88);opacity:.9;z-index:-1;animation:sunPulse 7s ease-in-out infinite}
+@keyframes heroHalo{to{transform:rotate(10deg) scale(1.04);border-radius:55% 45% 60% 40%}}
+@keyframes sunPulse{50%{transform:scale(1.08);filter:drop-shadow(0 0 90px #ffb43e99)}}
+.hero h1{font-size:clamp(4rem,10vw,9.6rem);line-height:.84;letter-spacing:-.055em;text-shadow:0 12px 60px #12061155}
+.hero h1 em,.section-title em{color:var(--accent);font-family:'Great Vibes',cursive;font-weight:400;letter-spacing:0}
+.hero .eyebrow,.intro-kicker,.section-index{color:var(--accent)}
+.marquee{background:linear-gradient(90deg,#8f233f,#d14d5d,#9c2546);color:#fff4dc}
+.love-ribbon{overflow:hidden;padding:17px 0;background:linear-gradient(100deg,#ffcf67,#ffe4a2,#f39a76);color:#4a1428;transform:rotate(-1.3deg) scale(1.02);border-block:1px solid #fff1c7}
+.ribbon-track{display:flex;align-items:center;gap:35px;width:max-content;animation:ribbonMove 26s linear infinite;font-size:.66rem;letter-spacing:.24em;font-weight:800}
+.ribbon-track b{font-size:1.1rem;color:#a22d4d}
+@keyframes ribbonMove{to{transform:translateX(-50%)}}
+.content-section{position:relative}
+.section-title{font-size:clamp(3rem,6vw,6.5rem);line-height:.92;letter-spacing:-.045em}
+.occasion-card{border:1px solid #ffd36f55;box-shadow:0 24px 80px #10030c55;position:relative;overflow:hidden}
+.occasion-card:after{content:"";position:absolute;inset:-40% -20%;background:linear-gradient(115deg,transparent 35%,#fff2c71c 48%,transparent 60%);transform:translateX(-100%);animation:cardShimmer 8s ease-in-out infinite}
+@keyframes cardShimmer{55%,100%{transform:translateX(100%)}}
+.moment,.calendar-card,.date-story,.note,.clock-card,.dream-card{box-shadow:0 18px 55px #12040d26}
+.moment{transition:transform .45s cubic-bezier(.2,.8,.2,1),border-color .4s}.moment:hover{transform:translateY(-12px) rotate(-1deg);border-color:var(--gold)}
+.note{transform-style:preserve-3d;transition:transform .65s cubic-bezier(.2,.8,.2,1),box-shadow .4s}.note:hover{transform:translateY(-9px) rotateY(-7deg) rotateX(3deg);box-shadow:0 28px 70px #10040b55}
+.orbit{filter:drop-shadow(0 0 28px #ffb43e44)}
+.orbit-core{background:radial-gradient(circle at 35% 25%,#ffe8ad,#d28c37 52%,#8b2743);color:#45172a;box-shadow:0 0 65px #ffc75b77}
+.orbit-dot{background:#ffcf67;box-shadow:0 0 24px #ffcf67}
+.dream-card{border-color:#ffd36f44;box-shadow:0 18px 60px #12040d44}.dream-card:hover,.dream-card.active{box-shadow:0 25px 70px #ff9c4b30;transform:translateY(-12px) scale(1.015)}
+/* Split-curtain opening */
+.intro{background:radial-gradient(ellipse at 50% 48%,#81233e 0,#421329 44%,#260d1b 100%);isolation:isolate}
+.curtain{position:absolute;z-index:1;top:0;bottom:0;width:51%;background:linear-gradient(115deg,#2b0d1c,#681934 52%,#351020);box-shadow:inset 0 0 90px #10040c88;transition:transform 1.5s cubic-bezier(.77,0,.18,1)}
+.curtain:after{content:"";position:absolute;top:0;bottom:0;width:4px;background:linear-gradient(transparent,#ffcf67,#fff2c2,#ffcf67,transparent);opacity:.45}
+.curtain-left{left:0;border-right:1px solid #ffcf6733}.curtain-left:after{right:0}
+.curtain-right{right:0;border-left:1px solid #ffcf6733}.curtain-right:after{left:0}
+.intro-glow{position:absolute;z-index:0;width:30vw;height:30vw;min-width:280px;min-height:280px;border-radius:50%;background:radial-gradient(circle,#ffe9b7 0,#ffbf58 12%,#f06b69 35%,#9a254b 58%,transparent 72%);filter:blur(3px);opacity:.58;animation:portalPulse 5s ease-in-out infinite}
+@keyframes portalPulse{50%{transform:scale(1.2);opacity:.9;filter:blur(8px)}}
+.intro:before,.intro:after{border-color:#ffdb8b55;z-index:0}.intro-content{z-index:3}
+.portal-mark{width:180px;height:180px;margin:20px auto 12px;position:relative;display:grid;place-items:center}
+.portal-ring{position:absolute;inset:12px;border:1px solid #ffdc8b;border-radius:50%;box-shadow:0 0 35px #ffcb6666,inset 0 0 30px #ffcb6633;animation:portalRotate 16s linear infinite}
+.portal-ring:before,.portal-ring:after{content:"";position:absolute;inset:-12px;border:1px dashed #ffe4a277;border-radius:50%}.portal-ring:after{inset:25px;border-style:solid;opacity:.55}
+@keyframes portalRotate{to{transform:rotate(360deg)}}
+.portal-heart{font:5rem 'Cormorant Garamond',serif;color:#ffe6a6;text-shadow:0 0 30px #ffb84d,0 0 80px #ff8c5e;animation:heartFloat 3s ease-in-out infinite}
+@keyframes heartFloat{50%{transform:translateY(-8px) scale(1.08)}}
+.portal-orbit{position:absolute;width:190px;height:65px;border:1px solid #ffe0a477;border-radius:50%;transform:rotate(32deg);animation:orbitSpin 9s linear infinite}
+.orbit-two{transform:rotate(-42deg);animation-direction:reverse;width:205px;height:80px}
+@keyframes orbitSpin{to{rotate:360deg}}
+.intro-title{font:500 clamp(2.7rem,7vw,5.8rem)/.9 'Cormorant Garamond',serif;color:#fff4e6;opacity:0;animation:titleIn 1s ease .65s forwards}
+.intro-title em{font:400 clamp(2.3rem,6vw,4.7rem) 'Great Vibes',cursive;color:#ffcf67}
+.intro-copy{color:#ffe7c5;opacity:0;animation:fadeIn .8s ease 1s forwards}
+.enter-btn{opacity:0;animation:fadeIn .8s ease 1.25s forwards;border:1px solid #ffcf67;background:linear-gradient(100deg,#ffcf67,#f19a70);color:#431329;padding:15px 28px;display:inline-flex;gap:24px;align-items:center;font-weight:800;box-shadow:0 10px 35px #ffb43e33}
+.enter-btn b{font-size:1.1rem}.enter-btn:hover{transform:translateY(-4px);box-shadow:0 15px 45px #ffb43e77}
+.intro-footnote{margin-top:24px;color:#f0c8a4;font-size:.54rem;letter-spacing:.2em;opacity:0;animation:fadeIn .8s ease 1.4s forwards}
+.intro.opening .curtain-left{transform:translateX(-101%)}.intro.opening .curtain-right{transform:translateX(101%)}
+.intro.opening .intro-content{animation:portalExit .7s ease .45s forwards}.intro.opening .intro-glow{animation:portalBurst 1.2s ease forwards}
+@keyframes portalExit{to{opacity:0;transform:translateY(-22px) scale(.96)}}
+@keyframes portalBurst{0%{opacity:.6;transform:scale(1)}60%{opacity:1;transform:scale(1.6)}100%{opacity:0;transform:scale(2.3)}}
+.intro.hide{opacity:0;visibility:hidden;transition:opacity .7s ease,visibility .7s}
+.intro-spark{position:absolute;z-index:2;color:#ffdf91;font-size:2rem;text-shadow:0 0 24px #ffcf67;animation:sparkDrift 4s ease-in-out infinite}
+.intro-spark-one{top:22%;left:22%}.intro-spark-two{right:20%;bottom:22%;animation-delay:-2s}
+@keyframes sparkDrift{50%{transform:translateY(-18px) rotate(30deg);opacity:.4}}
+/* Interactive constellation */
+.constellation-section{position:relative;overflow:hidden;padding:clamp(90px,12vw,160px) 8vw;background:radial-gradient(ellipse at 50% 50%,#64213b,#351126 65%,#260d1b);color:#fff4e6}
+.constellation-backdrop{position:absolute;inset:0;background-image:radial-gradient(#ffdc8b99 1px,transparent 1px);background-size:54px 54px;opacity:.2;mask-image:linear-gradient(transparent,black 20%,black 80%,transparent)}
+.constellation-inner{position:relative;max-width:1100px;margin:auto;text-align:center}
+.constellation-inner .section-title{color:#fff4e6;margin:20px 0}.constellation-inner .section-desc{color:#e6c4b7;margin:0 auto}
+.star-map{height:390px;max-width:760px;margin:30px auto 0;position:relative;background:radial-gradient(ellipse at 50% 50%,#ffbf5820,transparent 58%)}
+.constellation-star{position:absolute;z-index:2;border:0;background:transparent;color:#ffdc82;font-size:2.5rem;cursor:pointer;filter:drop-shadow(0 0 12px #ffce66);animation:starPulse 2.5s ease-in-out infinite;transition:transform .3s,color .3s}
+.constellation-star:hover,.constellation-star.active{transform:scale(1.6);color:#fff4bf}
+.constellation-star small{display:block;font:.55rem 'DM Sans',sans-serif;letter-spacing:.1em;color:#f7c9b3}
+.star-a{left:12%;top:23%}.star-b{left:39%;top:8%;animation-delay:-.7s}.star-c{right:13%;top:26%;animation-delay:-1.2s}.star-d{left:27%;bottom:15%;animation-delay:-1.8s}.star-e{right:27%;bottom:13%;animation-delay:-.4s}
+@keyframes starPulse{50%{filter:drop-shadow(0 0 28px #ffce66);transform:scale(1.12)}}
+.star-map-line{position:absolute;height:1px;background:linear-gradient(90deg,transparent,#ffdc8b99,transparent);transform-origin:left center;opacity:.7}
+.line-a{width:36%;left:17%;top:29%;transform:rotate(-23deg)}.line-b{width:36%;left:43%;top:17%;transform:rotate(25deg)}.line-c{width:31%;left:32%;top:72%;transform:rotate(-20deg)}.line-d{width:34%;left:47%;top:72%;transform:rotate(-23deg)}
+.star-map-core{position:absolute;left:50%;top:49%;transform:translate(-50%,-50%);width:100px;height:100px;border:1px solid #ffdc8b88;border-radius:50%;display:grid;place-items:center;font:1.1rem 'Cormorant Garamond',serif;color:#ffdf9c;box-shadow:0 0 45px #ffbf5833,inset 0 0 35px #ffbf5822}
+.star-map-core i{color:#ff8a8a}
+.constellation-message{max-width:600px;min-height:66px;margin:0 auto;padding:18px 20px;border:1px solid #ffdc8b44;background:#ffffff0a;color:#ffe5bb;font:italic 1.3rem 'Cormorant Garamond',serif;transition:all .3s}
+.finale-section{min-height:82vh;display:grid;place-items:center;position:relative;overflow:hidden;text-align:center;padding:110px 7vw;background:radial-gradient(ellipse at 50% 42%,#85213f,#3b1128 58%,#260d1b)}
+.finale-aura{position:absolute;width:min(65vw,650px);aspect-ratio:1;border-radius:50%;border:1px solid #ffcf6755;box-shadow:0 0 90px #ffbd5930,inset 0 0 90px #ffbd5920;animation:finaleRotate 26s linear infinite}
+.finale-aura:before,.finale-aura:after{content:"";position:absolute;inset:8%;border:1px dashed #ffcf6755;border-radius:50%}.finale-aura:after{inset:20%;border-style:solid}
+@keyframes finaleRotate{to{transform:rotate(360deg)}}
+.finale-content{position:relative;max-width:700px}.finale-eyebrow{font-size:.6rem;letter-spacing:.28em;color:#ffdc8b}
+.finale-star{font-size:2rem;color:#ffcf67;margin:25px 0;text-shadow:0 0 25px #ffcf67}
+.finale-content h2{font:500 clamp(3.2rem,7vw,6.5rem)/.92 'Cormorant Garamond',serif;color:#fff2e3;margin:0}
+.finale-content h2 em{font:400 clamp(2.8rem,6vw,5rem) 'Great Vibes',cursive;color:#ffcf67}
+.finale-content p{color:#f0c9ba;line-height:1.9;margin:28px 0}
+.surprise-button,.surprise-again{border:1px solid #ffcf67;background:linear-gradient(100deg,#ffcf67,#ff977b);color:#45152a;padding:15px 25px;letter-spacing:.08em;font-weight:800;box-shadow:0 12px 40px #ffb43e33;transition:.3s}
+.surprise-button:hover,.surprise-again:hover{transform:translateY(-4px);box-shadow:0 18px 48px #ffb43e66}
+.surprise-button span{font-size:1.2rem;margin-left:14px}
+.surprise-modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:22px;opacity:0;visibility:hidden;transition:.4s}
+.surprise-modal.open{opacity:1;visibility:visible}
+.surprise-backdrop{position:absolute;inset:0;background:#160610d9;backdrop-filter:blur(12px)}
+.surprise-card{position:relative;width:min(100%,520px);padding:55px 42px 42px;text-align:center;background:radial-gradient(circle at 50% 0,#fff0cf,#fff8ef 48%,#f5dfd4);color:#4a1c2d;border:1px solid #f2c96f;box-shadow:0 35px 120px #0008;transform:translateY(25px) scale(.94);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.surprise-modal.open .surprise-card{transform:translateY(0) scale(1)}
+.surprise-close{position:absolute;right:15px;top:12px;border:0;background:transparent;color:#6b3544;font-size:2rem}
+.surprise-flower{font-size:2.8rem;color:#c48a3b;margin-bottom:12px;animation:flowerTurn 12s linear infinite}
+@keyframes flowerTurn{to{transform:rotate(360deg)}}
+.surprise-card h2{font:500 3rem 'Cormorant Garamond',serif;margin:15px 0;color:#69223e}
+.surprise-card p{font:italic 1.35rem/1.6 'Cormorant Garamond',serif;color:#654451}
+.surprise-sign{font:1rem 'Cormorant Garamond',serif;margin:22px 0;color:#7b5360}.surprise-sign i{font:2rem 'Great Vibes',cursive;color:#a74a5c}
+.surprise-again{font-size:.65rem;padding:12px 18px}
+.spark-burst{position:fixed;z-index:120;pointer-events:none;color:#ffcf67;font-style:normal;font-size:17px;text-shadow:0 0 12px #ffcf67;animation:sparkBurst 1s ease-out forwards}
+@keyframes sparkBurst{to{transform:translate(var(--dx),var(--dy)) scale(.2) rotate(100deg);opacity:0}}
+@media(max-width:800px){.hero:after{right:4%;top:15%;opacity:.48}.star-map{height:340px}.constellation-section{padding:90px 6vw}}
+@media(max-width:520px){.portal-mark{width:145px;height:145px}.portal-heart{font-size:4rem}.portal-orbit{width:155px}.orbit-two{width:165px}.intro-footnote{font-size:.46rem}.star-map{height:300px}.constellation-star{font-size:2rem}.surprise-card{padding:48px 24px 30px}.finale-aura{width:90vw}}
+@media(prefers-reduced-motion:reduce){.curtain,.portal-ring,.portal-heart,.intro-glow,.hero:before,.hero:after,.ribbon-track,.finale-aura,.constellation-star{animation:none!important;transition:none!important}}
+
+
+/* Smooth flip cards, understated monogram, and scroll-aware navigation */
+.nav{transform:translateY(0);transition:transform .55s cubic-bezier(.22,.75,.2,1),background .35s,box-shadow .35s;will-change:transform}
+.nav.nav-hidden{transform:translateY(-110%)}
+.nav.nav-visible{transform:translateY(0)}
+.nav.nav-visible.nav-scrolled{background:color-mix(in srgb,var(--bg) 88%,transparent);box-shadow:0 12px 35px #10040d20}
+.brand{color:var(--gold);text-shadow:0 0 18px #ffcf6733}
+.brand b{color:var(--gold)}
+.orbit-core{background:transparent!important;color:var(--gold)!important;box-shadow:none!important;border-color:var(--gold)!important;text-shadow:0 0 18px #ffcf6755;font-size:1.25rem!important}
+.orbit-core:after{content:"";position:absolute;inset:10px;border:1px solid #ffcf6744;border-radius:50%;pointer-events:none}
+.dream-grid{perspective:1500px;align-items:stretch}
+.dream-card{padding:0!important;min-height:330px;overflow:visible!important;background:transparent!important;border:0!important;box-shadow:none!important;perspective:1400px;outline-offset:5px}
+.dream-card:before{display:none}
+.dream-card-inner{display:block;position:relative;width:100%;height:100%;min-height:330px;transform-style:preserve-3d;transition:transform .85s cubic-bezier(.2,.75,.2,1);}
+.dream-card.is-flipped .dream-card-inner{transform:rotateY(180deg)}
+.dream-face{position:absolute;inset:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;text-align:left;padding:25px 23px;border:1px solid #ffd36f55;background:linear-gradient(150deg,color-mix(in srgb,var(--panel) 91%,#a94d59 9%),color-mix(in srgb,var(--bg2) 72%,#a54b5b 28%));color:var(--ink);backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;box-shadow:0 18px 55px #12040d30;transition:border-color .35s,box-shadow .35s}
+.dream-face:after{content:"";position:absolute;width:210px;height:210px;border-radius:50%;right:-90px;bottom:-125px;background:radial-gradient(circle,#ffcf6730,transparent 70%);pointer-events:none}
+.dream-front .dream-symbol{align-self:center;margin:auto 0 20px;color:var(--gold);font-size:2.25rem}
+.dream-front strong{font-size:clamp(1.45rem,2.5vw,2rem);margin-bottom:20px}
+.dream-front small,.dream-back small{margin-top:18px;color:var(--accent2);font-size:.6rem;letter-spacing:.16em;text-transform:uppercase}
+.dream-back{transform:rotateY(180deg);justify-content:center;gap:15px;background:linear-gradient(145deg,#65223e,#3b142a 75%);border-color:#ffd36f99;}
+.dream-back .dream-symbol{font-size:1.7rem;color:var(--gold);margin:0}
+.dream-back strong{font:600 clamp(1.45rem,2.3vw,1.9rem)/1.05 'Cormorant Garamond',serif;color:#ffe0a0}
+.dream-detail{font:400 .88rem/1.75 var(--sans);color:#f0d5cb;max-width:34ch}
+.dream-card:hover .dream-face,.dream-card:focus-visible .dream-face{border-color:var(--gold);box-shadow:0 25px 65px #ff9c4b24}
+.dream-card:hover{transform:none!important}
+.dream-card.is-flipped:hover{transform:none!important}
+.dream-card:focus-visible{outline:2px solid var(--gold);outline-offset:7px}
+html[data-theme="light"] .dream-face{color:#4b2030;background:linear-gradient(150deg,#fffaf4,#f4d9d0);border-color:#b77b4e77}
+html[data-theme="light"] .dream-back{background:linear-gradient(145deg,#f4d8ca,#fff4e9);border-color:#b77b4e}
+html[data-theme="light"] .dream-detail{color:#684451}
+html[data-theme="light"] .dream-back strong{color:#8a4c35}
+.dream-reveal{display:none!important}
+@media(max-width:850px){.dream-card,.dream-card-inner{min-height:300px}.dream-face{padding:21px 18px}}
+@media(max-width:520px){.dream-card,.dream-card-inner{min-height:250px}.dream-face{padding:17px 14px}.dream-back{gap:10px}.dream-detail{font-size:.76rem;line-height:1.55}.dream-back strong{font-size:1.35rem}.dream-front strong{font-size:1.3rem}}
+@media(prefers-reduced-motion:reduce){.nav,.dream-card-inner{transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+
+/* Cinematic florist-style rose bouquet — isolated to the bouquet section */
+.bouquet-gift{position:relative;isolation:isolate;overflow:hidden;padding:clamp(76px,10vw,126px) 6vw 112px;background:radial-gradient(ellipse at 50% 48%,#74243f 0%,#42182d 48%,#1d0b19 100%);color:#fff3e9;text-align:center}
+.bouquet-gift:before,.bouquet-gift:after{content:"";position:absolute;pointer-events:none;border:1px solid #f4c77b20;border-radius:50%;width:640px;height:640px;left:50%;top:54%;transform:translate(-50%,-50%);animation:bouquetHalo 20s ease-in-out infinite alternate}
+.bouquet-gift:after{width:850px;height:850px;animation-delay:-9s;opacity:.42}
+@keyframes bouquetHalo{to{transform:translate(-50%,-50%) rotate(24deg) scale(1.07);border-color:#f4c77b42}}
+.bouquet-opening{position:relative;z-index:3;min-height:112px;display:grid;place-content:center;margin:0 auto 18px}
+.bouquet-opening-line{font:700 clamp(1.55rem,4vw,2.8rem)/1.2 'Cormorant Garamond',serif;letter-spacing:.015em;min-height:1.25em}
+.bouquet-opening-line .she{color:#f17f9c}.bouquet-opening-line .gold-words{color:#f2c878}
+.bouquet-opening-line .type-caret{display:inline-block;width:2px;height:1em;background:#f2c878;vertical-align:-.12em;margin-left:5px;animation:caretBlink .75s steps(1) infinite}
+@keyframes caretBlink{50%{opacity:0}}
+.bouquet-heading{position:relative;z-index:2;max-width:720px;margin:0 auto 14px;opacity:0;transform:translateY(16px);transition:opacity .8s,transform .8s}
+.bouquet-gift.show-bouquet .bouquet-heading{opacity:1;transform:none}.bouquet-heading .kicker{color:#f5bd8b}
+.bouquet-heading h2{font:600 clamp(2.7rem,6vw,5rem)/.98 'Cormorant Garamond',serif;margin:14px 0;color:#fff3e9}.bouquet-heading h2 em{font-family:'Great Vibes',cursive;color:#f4a0ad;font-weight:400}
+.bouquet-heading p{max-width:500px;margin:0 auto;color:#e8c8c1;line-height:1.8;font-size:.92rem}
+.bouquet-stage{position:relative;z-index:2;width:min(100%,620px);max-height:min(70vh,610px);margin:0 auto -6px;filter:drop-shadow(0 28px 48px #09040c70);cursor:pointer;touch-action:manipulation;opacity:0;transform:translateY(24px) scale(.97);transition:opacity .9s .2s,transform .9s .2s}
+.bouquet-gift.show-bouquet .bouquet-stage{opacity:1;transform:none}
+.bouquet-art{display:block;width:100%;height:auto;max-height:min(70vh,610px);object-fit:contain;overflow:visible}.bouquet-glow{fill:#f18da8;opacity:.22;filter:blur(38px);animation:bouquetGlow 4.5s ease-in-out infinite}
+@keyframes bouquetGlow{50%{opacity:.36;transform:scale(1.12);transform-origin:center}}
+.bouquet-paper{transform-origin:300px 435px;opacity:0}.bouquet-gift.blooming .bouquet-paper{animation:paperRise 1.25s cubic-bezier(.2,.8,.2,1) .15s forwards}
+@keyframes paperRise{from{opacity:0;transform:translateY(48px) scale(.88)}to{opacity:1;transform:none}}
+.bouquet-stem{fill:none;stroke:#687f4b;stroke-width:5;stroke-linecap:round;stroke-dasharray:290;stroke-dashoffset:290}.bouquet-gift.blooming .bouquet-stem{animation:stemGrow 1.7s ease forwards}
+@keyframes stemGrow{to{stroke-dashoffset:0}}
+.bouquet-leaf{fill:url(#realLeaf);stroke:#465c3d;stroke-width:1.4;filter:drop-shadow(0 3px 4px #12090b66);transform-box:fill-box;transform-origin:10% 90%;opacity:0}
+.bouquet-gift.blooming .bouquet-leaf{animation:leafOpen .9s cubic-bezier(.2,.8,.2,1) forwards}
+.bouquet-leaf.l1{animation-delay:.75s}.bouquet-leaf.l2{animation-delay:.88s}.bouquet-leaf.l3{animation-delay:1s}.bouquet-leaf.l4{animation-delay:1.12s}.bouquet-leaf.l5{animation-delay:1.24s}.bouquet-leaf.l6{animation-delay:1.36s}.bouquet-leaf.l7{animation-delay:1.48s}.bouquet-leaf.l8{animation-delay:1.6s}.bouquet-leaf.l9{animation-delay:1.72s}.bouquet-leaf.l10{animation-delay:1.84s}
+@keyframes leafOpen{from{opacity:0;transform:scale(.08) rotate(-38deg)}to{opacity:1;transform:scale(1) rotate(0)}}
+.rose-bloom{transform-box:fill-box;transform-origin:center;opacity:0;scale:.08;filter:drop-shadow(0 7px 7px #3b102b88)}
+.bouquet-gift.blooming .rose-bloom{animation:roseBloom 1.5s cubic-bezier(.16,1.25,.3,1) forwards}
+.rose-bloom.r1{animation-delay:1.55s,6.55s}.rose-bloom.r2{animation-delay:1.78s,6.78s}.rose-bloom.r3{animation-delay:2.01s,7.01s}.rose-bloom.r4{animation-delay:2.24s,7.24s}.rose-bloom.r5{animation-delay:2.47s,7.47s}.rose-bloom.r6{animation-delay:2.7s,7.7s}.rose-bloom.r7{animation-delay:2.93s,7.93s}.rose-bloom.r8{animation-delay:3.16s,8.16s}.rose-bloom.r9{animation-delay:3.39s,8.39s}.rose-bloom.r10{animation-delay:3.62s,8.62s}
+@keyframes roseBloom{0%{opacity:0;scale:.08;rotate:-24deg}68%{opacity:1;scale:1.12;rotate:5deg}100%{opacity:1;scale:1;rotate:0}}
+.rose-bloom{transition:filter .5s ease}.bouquet-gift.blooming .rose-bloom{animation-name:roseBloom,roseSway;animation-duration:1.5s,6.8s;animation-timing-function:cubic-bezier(.16,1.25,.3,1),ease-in-out;animation-iteration-count:1,infinite;animation-direction:normal,alternate;animation-fill-mode:forwards,none}
+@keyframes roseSway{from{translate:0 0}to{translate:0 -2px}}
+.rose-petal{stroke:#8f3154;stroke-width:1.15;stroke-linejoin:round}.rose-pink .rose-petal{fill:url(#pinkPetalReal)}.rose-ivory .rose-petal{fill:url(#ivoryPetalReal)}
+.rose-fold{fill:none;stroke:#fff0e5;stroke-width:1.35;opacity:.42;stroke-linecap:round}.rose-pink .rose-fold{stroke:#ffd5e0}.rose-ivory .rose-fold{stroke:#fffdf2;opacity:.7}
+.rose-inner-petal{stroke:#9b3c5d;stroke-width:.95;stroke-linejoin:round}.rose-pink .rose-inner-petal{fill:url(#pinkInnerReal)}.rose-ivory .rose-inner-petal{fill:url(#ivoryInnerReal)}
+.rose-core{fill:none;stroke:#a83e62;stroke-width:5.5;stroke-linecap:round}.rose-ivory .rose-core{stroke:#c58c55}.rose-core-highlight{fill:none;stroke:#ffe5d5;stroke-width:1.7;stroke-linecap:round;opacity:.85}
+.bouquet-bow{opacity:0;filter:drop-shadow(0 5px 7px #16071366)}.bouquet-gift.blooming .bouquet-bow{animation:bowAppear 1.15s 4.15s cubic-bezier(.16,1,.3,1) forwards}
+@keyframes bowAppear{from{opacity:0;filter:drop-shadow(0 10px 14px #16071388) brightness(.82)}to{opacity:1;filter:drop-shadow(0 5px 7px #16071366) brightness(1)}}
+.bouquet-sparkle{fill:#ffe8b4;opacity:0;animation:sparkleDrift 3.5s ease-in-out infinite}.bouquet-sparkle:nth-of-type(2n){animation-delay:-1.4s}.bouquet-sparkle:nth-of-type(3n){animation-delay:-2.3s}
+@keyframes sparkleDrift{0%,100%{opacity:.15;transform:translateY(7px) scale(.7)}50%{opacity:.95;transform:translateY(-10px) scale(1.2)}}
+.bouquet-heart{fill:#f4a5b6;opacity:0;animation:heartFloat 6s ease-in-out infinite}.bouquet-heart:nth-of-type(2n){animation-delay:-2.5s}
+@keyframes heartFloat{0%,100%{opacity:0;transform:translateY(10px) scale(.7)}25%,75%{opacity:.75}50%{opacity:.95;transform:translateY(-22px) scale(1)}}
+.bouquet-tag-wrap{position:relative;z-index:4;display:flex;justify-content:center;margin:-34px auto 0;perspective:800px}
+.secret-tag{position:relative;transform-origin:50% -18px;display:inline-flex;flex-direction:column;align-items:center;gap:4px;min-width:250px;padding:15px 38px 17px;border:1px solid #ffe8c1;background:linear-gradient(110deg,#b96d72 0%,#f0c78f 18%,#fff0d4 48%,#d9a36e 78%,#a95069 100%);color:#54263a;box-shadow:0 13px 35px #08030b66;clip-path:polygon(0 0,100% 0,100% 82%,50% 100%,0 82%);transform:rotate(-2deg) translateY(12px);opacity:0;animation:tagDrop 1s 4.55s cubic-bezier(.16,1,.3,1) forwards,tagSwing 4.8s 5.55s ease-in-out infinite;cursor:pointer;transition:filter .35s}
+@keyframes tagDrop{from{opacity:0;transform:rotate(-2deg) translateY(12px)}to{opacity:1;transform:rotate(-2deg) translateY(0)}}
+@keyframes tagSwing{0%,100%{transform:rotate(-2deg)}22%{transform:rotate(2.2deg)}48%{transform:rotate(-1.1deg)}72%{transform:rotate(1.4deg)}}
+.secret-tag:before{content:"";position:absolute;top:-22px;left:50%;height:23px;width:2px;background:linear-gradient(#f8dca7,#b87b61);box-shadow:0 0 8px #ffe5b7}.secret-tag:after{content:"";position:absolute;top:5px;left:50%;width:7px;height:7px;border:1px solid #a85c63;border-radius:50%;background:#fff1d8;transform:translateX(-50%)}
+.secret-tag:hover,.secret-tag:focus-visible{filter:brightness(1.08) drop-shadow(0 12px 18px #0006);outline:2px solid #f8dca7;outline-offset:5px}
+.secret-tag .tag-kicker{font-size:.5rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700;margin-top:4px}.secret-tag strong{font:600 1.45rem 'Cormorant Garamond',serif}.secret-tag small{font-size:.56rem;letter-spacing:.12em;text-transform:uppercase}.secret-tag .tag-heart{position:absolute;right:20px;top:15px;color:#a34b61;font-size:1rem}
+.bouquet-caption{position:relative;z-index:2;margin:22px 0 0;color:#e6bdc0;font:italic clamp(1.25rem,3vw,1.65rem) 'Great Vibes',cursive}.bouquet-replay-hint{font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:#d9b6b5;margin:13px 0 0;opacity:.75}
+.bouquet-gift.replay-reset .rose-bloom{animation:none;opacity:0;scale:.08}.bouquet-gift.replay-reset .bouquet-stem{animation:none;stroke-dashoffset:290}.bouquet-gift.replay-reset .bouquet-leaf{animation:none;opacity:0}.bouquet-gift.replay-reset .bouquet-paper{animation:none;opacity:0}.bouquet-gift.replay-reset .bouquet-bow{animation:none;opacity:0}
+.bouquet-gift.replay-reset.blooming .bouquet-paper{animation:paperRise 1.25s cubic-bezier(.2,.8,.2,1) .15s forwards}.bouquet-gift.replay-reset.blooming .bouquet-stem{animation:stemGrow 1.7s ease forwards}.bouquet-gift.replay-reset.blooming .bouquet-leaf{animation:leafOpen .9s cubic-bezier(.2,.8,.2,1) forwards}.bouquet-gift.replay-reset.blooming .rose-bloom{animation:roseBloom 1.5s cubic-bezier(.16,1.25,.3,1) forwards}.bouquet-gift.replay-reset.blooming .bouquet-bow{animation:bowAppear 1s 4.15s cubic-bezier(.16,1,.3,1) forwards}
+.secret-letter-overlay{position:fixed;inset:0;z-index:120;display:grid;place-items:center;padding:22px;background:#100611c9;backdrop-filter:blur(12px);opacity:0;visibility:hidden;transition:opacity .55s,visibility .55s}.secret-letter-overlay.open{opacity:1;visibility:visible}
+.secret-letter-card{position:relative;width:min(100%,510px);padding:clamp(30px,6vw,54px);background:linear-gradient(145deg,#fff5e5,#f0d8bc);color:#54263a;box-shadow:0 30px 100px #0009;border:1px solid #fff1d7;transform:translateY(35px) rotateX(-9deg) scale(.92);opacity:0;transition:transform .75s cubic-bezier(.16,1,.3,1),opacity .55s}.secret-letter-overlay.open .secret-letter-card{transform:translateY(0) rotateX(0) scale(1);opacity:1}
+.secret-letter-card:before{content:"";position:absolute;inset:9px;border:1px solid #b9827055;pointer-events:none}.secret-letter-close{position:absolute;right:17px;top:12px;border:0;background:transparent;color:#75435a;font-size:1.8rem;cursor:pointer;width:44px;height:44px}.secret-letter-card .letter-kicker{font-size:.58rem;letter-spacing:.24em;text-transform:uppercase;color:#a35c69}.secret-letter-card h3{font:600 clamp(2rem,5vw,2.8rem) 'Cormorant Garamond',serif;margin:20px 0 12px}.secret-letter-card p{font:1.1rem/1.85 'Cormorant Garamond',serif;color:#684458;margin:0}.secret-letter-card .secret-sign{margin-top:25px;font:italic 1.3rem 'Great Vibes',cursive;color:#a34862}.secret-letter-card .secret-seal{display:block;margin:22px auto 0;text-align:center;color:#b76a72;font-size:1.5rem}
+@media(max-width:600px){.bouquet-gift{padding-inline:5vw}.bouquet-stage{width:min(100%,480px);max-height:none;margin:0 auto -6px}.bouquet-art{max-height:none}.bouquet-tag-wrap{margin:-22px auto 0}.secret-tag{min-width:220px}.secret-letter-card{padding:34px 28px}}
+@media(prefers-reduced-motion:reduce){.bouquet-gift:before,.bouquet-gift:after,.bouquet-glow,.bouquet-paper,.bouquet-stem,.bouquet-leaf,.rose-bloom,.bouquet-bow,.bouquet-sparkle,.bouquet-heart,.secret-tag{animation:none!important;opacity:1;stroke-dashoffset:0;scale:1}.bouquet-opening-line .type-caret{display:none}}
+
+</style>
+</head>
+<body>
+<div id="sky" aria-hidden="true"><i class="orb a"></i><i class="orb b"></i><i class="orb c"></i></div><div id="particles" aria-hidden="true"></div><div class="grain"></div>
+<div class="intro" id="intro" aria-label="A cinematic invitation">
+ <div class="curtain curtain-left"></div><div class="curtain curtain-right"></div>
+ <div class="intro-glow"></div><div class="intro-spark intro-spark-one">✦</div><div class="intro-spark intro-spark-two">✧</div>
+ <div class="intro-content">
+  <div class="intro-kicker">A little virtual world of Us</div>
+  <div class="portal-mark"><span class="portal-ring"></span><span class="portal-heart">♡</span><span class="portal-orbit orbit-one"></span><span class="portal-orbit orbit-two"></span></div>
+  <h1 class="intro-title">Two hearts<br><em>Our Beautiful One Year</em></h1>
+  <p class="intro-copy">NEW YEAR 2027&nbsp; ✦ &nbsp;OUR ONE YEAR LOVE ANNIVERSARY</p>
+  <button class="enter-btn" id="enter-btn"><span>I LOVE YOU MY LOVE ♡ </span><b>↗</b></button>
+  <div class="intro-footnote">FOR SHIVANANDHINI & INBAKUMAR · 04 JANUARY 2027</div>
+ </div>
+</div>
+<nav class="nav"><a class="brand" href="#home">S <b>✦</b> I</a><div class="nav-right"><div class="navlinks" id="navlinks"><a href="#countdown">The date</a><a href="#chapter">Our chapter</a><a href="#notes">Little things</a><a href="#world">Two skies</a><a href="#constellation">Our stars</a><a href="#someday">Someday, together</a></div><button class="theme-btn" id="theme-btn" aria-label="Toggle colour theme">☼</button><button class="menu-btn" id="menu-btn" aria-label="Open navigation">☰</button></div></nav>
+<main id="home">
+<header class="hero"><div class="hero-inner"><div class="eyebrow">A thousand miles · two celebrations · one year of Togetherness</div><h1>I love You <br><em>Inba ♡ </em></h1><div class="hero-bottom"><p class="hero-copy">Happy new year and First year Love Anniversary Pattuu ma ♡ Its a new year beginning, and This is another chapter of the love we chose on January 4 and continues...</p><div class="hero-meta">01.01.2027 · A fresh beginning<br>04.01.2027 · Our first love anniversary<br>Two reasons to celebrate us</div></div></div><div class="scroll-cue"><i></i>Let's Celebrate...</div></header>
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>one new year and one more year of us ✦</span><span>somewhere between us ✦</span><span>always choosing you ✦</span><span>one new year and one more year of us ✦</span><span>somewhere between us ✦</span></div></div>
+<div class="love-ribbon" aria-hidden="true"><div class="ribbon-track"><span>YOU ARE MY FAVOURITE</span><b>✦</b><span>I LOVE YOU</span><b>♡</b><span>MY SWEETHEART</span><b>✦</b><span>LOVELY CHETTUU</span><b>♡</b> <span>PATTUUU</span><b>✦</b><span>AMULUU</span><b>♡</b><span>THANGO</span><b>✦</b><span>EN INBA</span><b>♡</b><span>VAIRAM</span><b>✦</b></div></div>
+<section class="content-section count-section" id="countdown"><div class="section-top reveal"><div class="section-index">01 / Two beautiful beginnings</div><div><h2 class="section-title">Happy new year<br><em style="font-family:Great Vibes,cursive;color:var(--accent2);font-weight:400">Inbakumar</em></h2><p class="section-desc">First, a happiest New year❤️ Then, four days later, we celebrate the day of our official Love. Two milestones, held in one heart🥰❤️</p></div></div><div class="dual-counts reveal"><article class="occasion-card newyear"><div class="occasion-tag">✦ A fresh chapter</div><h3>Welcome, 2027</h3><div class="occasion-date">January 01 · New Year</div><div class="occasion-timer"><div><b id="ny-days">--</b><small>Days</small></div><div><b id="ny-hours">--</b><small>Hours</small></div><div><b id="ny-minutes">--</b><small>Minutes</small></div><div><b id="ny-seconds">--</b><small>Seconds</small></div></div><div class="occasion-line">May this year bring us closer</div></article><article class="occasion-card anniversary"><div class="occasion-tag">♡ The day we became us</div><h3>Our first love anniversary</h3><div class="occasion-date">January 04 · One year of us</div><div class="occasion-timer"><div><b id="ann-days">--</b><small>Days</small></div><div><b id="ann-hours">--</b><small>Hours</small></div><div><b id="ann-minutes">--</b><small>Minutes</small></div><div><b id="ann-seconds">--</b><small>Seconds</small></div></div><div class="occasion-line">One year of us. A lifetime to go.....</div></article></div></section>
+<section class="content-section" id="chapter"><div class="section-top reveal"><div class="section-index">02 / MY LOVE</div><div><h2 class="section-title">Not just a date,<br>A beginning</h2><p class="section-desc">We fell in love🥹❤️ The most unexpected day when I confessed my love to you🫂❤️ but you made it so special🧿 You said, "I'll confess my love when I see you face to face" and have to see my eyes, And that beautiful day was January 4th 2026❤️</p></div></div><div class="timeline reveal"><article class="moment"><div class="n">01</div><div class="symbol">✧</div><h3>Its all began</h3><p>We started to talk, day by day our time increased ✨️ oru stage la pesama iruka mudiyala its a diff feeling then I realised 🥹🧿❤️you are the love of my life, and I decided to confess my feelings 🥰❤️</p></article><article class="moment"><div class="n">02</div><div class="symbol">♡</div><h3>January 4, 2026</h3><p>We spent 365 days of long distance love, filled with video calls, endless conversations, laughter, smiles, fights, arguments, time, and countless efforts😭❤️🧿really blessed 🥹🫂Thank you for standing by my side and supporting me everything💕 I love youuu so much Pattuuu ma🥰❤️this 2026 is so magical😍✨️because of you❤️🧿</p></article><article class="moment"><div class="n">03</div><div class="symbol">✦</div><h3>January 4, 2027</h3><p>I wish to see you soon, nerula meet panna romba wait pandran🥹🏃🏻‍♀️🫂❤️to hold your hands and long hugs🫂🥰 May our upcoming days to be filled with lots of love, memories and blessings, and togetherness ❤️🧿✨️and I knw, You will be there for me always 😍💃🏻❤️ I love you Inba ma 🥰❤️✨</p></article></div></section>
+<section class="content-section date-section" id="date"><div class="section-top reveal"><div class="section-index">03 / Mark this moment</div><div><h2 class="section-title">January,<br>our Day</h2><p class="section-desc"> The day we remembered forever and ever🥰❤️ — it's the day our love story became official</p></div></div><div class="date-layout reveal"><div class="calendar-card"><div class="cal-head"><h3>January 2027</h3><span>OUR SPECIAL MONTH</span></div><div class="week"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div><div class="days" id="days-grid"></div></div><div class="date-story"><div class="micro">A date to keep close</div><div class="date-number">04</div><h3>The day we became us.</h3><p>January 4, 2026 — the start of our Love story And on January 4, 2027, we celebrate our first beautiful year of choosing each other, across every mile and every time zone🥹🫂❤️</p></div></div></section>
+<section class="content-section notes-section" id="notes"><div class="section-top reveal"><div class="section-index">04 / Open it</div><div><h2 class="section-title">Little things<br>I want you to know</h2><p class="section-desc">A few tiny reminders, folded up like letters. Pick one. Let it find you exactly when you need it🥰❤️</p></div></div><div class="note-grid reveal" id="note-grid"></div><div class="notes-foot">Tap a card to unfold a little reminder&nbsp; ↗</div></section>
+<section class="content-section world-section" id="world"><div class="section-top reveal"><div class="section-index">05 / Two skies</div><div><h2 class="section-title">Different hours<br>Same Moon</h2><p class="section-desc">When one of us is greeting the day and the other is winding down, the same moon still hangs somewhere above us to tell you are with me🥰❤️</p></div></div><div class="world-layout reveal"><div class="orbit"><div class="orbit-core">S&nbsp;✦&nbsp;I</div><i class="orbit-dot"></i></div><div class="clock-stack"><div class="clock-card"><div><div class="place">🇮🇳 &nbsp; India · Asia/Kolkata</div><h3>Shivanandhini</h3></div><div><time id="india-time">--:--:--</time><small id="india-date">Chennai</small></div></div><div class="clock-card"><div><div class="place">🇺🇸 &nbsp; United States · Eastern time</div><h3>Inbakumar</h3></div><div><time id="usa-time">--:--:--</time><small id="usa-date">Eastern Time</small></div></div><p style="font-size:.68rem;color:var(--muted);line-height:1.7"><code></code> </p></div></div></section>
+
+<section class="constellation-section" id="constellation">
+ <div class="constellation-backdrop"></div><div class="constellation-inner reveal">
+  <div class="section-index">06 / A little Wishes</div>
+  <h2 class="section-title">Somewhere in this universe,<br><em>there's always you</em></h2>
+  <p class="section-desc">Touch a glowing star. Each one carries a little reminder from me to you</p>
+  <div class="star-map" role="group" aria-label="Interactive love constellation">
+   <button class="constellation-star star-a" data-message="Evolo Busy ah irunthalum lets have some quality time for eachother🥹🫂🧿">✦<small>01</small></button>
+   <button class="constellation-star star-b" data-message="I hope we will see soon, then give me tight and long hug🫂🏃🏻‍♀️❤️">✧<small>02</small></button>
+   <button class="constellation-star star-c" data-message="Lets celebrate our every little moments with lots of love🥹❤️">✦<small>03</small></button>
+   <button class="constellation-star star-d" data-message="We talk, we laugh, we love, we fight, we cook, we support, we care, we grow older together🥰❤️">✧<small>04</small></button>
+   <button class="constellation-star star-e" data-message="Promise me to keep choosing me forever🫂❤️ I Love you ❤️🧿">✦<small>05</small></button>
+   <div class="star-map-line line-a"></div><div class="star-map-line line-b"></div><div class="star-map-line line-c"></div><div class="star-map-line line-d"></div>
+   <div class="star-map-core">S <i>♡</i> I</div>
+  </div>
+  <div class="constellation-message" id="constellation-message" aria-live="polite">Choose a star to reveal your little message.</div>
+ </div>
+</section>
+<section class="content-section someday-section" id="someday">
+ <div class="section-top reveal">
+  <div class="section-index">07 / The days </div>
+  <div>
+   <h2 class="section-title">we're dreaming of<br><em>Someday, together✦</em></h2>
+   <p class="section-desc">A little collection of moments, waiting for the day distance becomes a story we tell. Choose a card and unfold the moment.</p>
+  </div>
+ </div>
+ <div class="someday-intro reveal"><span class="someday-ornament">✦</span><p>Some dreams don't need a date yet<br><i>Just to keep choosing eachother🫂🧿</i></p><span class="someday-ornament">✦</span></div>
+ <div class="dream-grid reveal">
+  <button class="dream-card" aria-pressed="false" aria-label="Flip card: Talks that lasts forever" data-title="The first msg, without a screen" data-detail="No countdown on a phone. No little delay before a hug. Just the simplest, happiest moment: finally being in the same place🫂❤️"><span class="dream-card-inner"><span class="dream-face dream-front"><span class="dream-no">01 / THE FIRST</span><span class="dream-symbol">♡</span><strong>Talks that <br>lasts forever.</strong><small>Tap to flip ↗</small></span><span class="dream-face dream-back"><span class="dream-no"></span><span class="dream-symbol">✦</span><strong>The first hello,<br>without a screen.</strong><span class="dream-detail">No countdown on a phone. No little delay before a hug. Just the simplest, happiest moment: finally being in the same place🫂❤️</span><small>Tap to turn back ↶</small></span></span></button>
+  <button class="dream-card" aria-pressed="false" aria-label="Flip card: Slow mornings and no byes" data-title="A slow morning, side by side" data-detail="A lovely morning, some tea with warm hugs🫂🥰, nowhere urgent to be, and the quiet comfort of sharing the same room"><span class="dream-card-inner"><span class="dream-face dream-front"><span class="dream-no">02 / THE ORDINARY</span><span class="dream-symbol">☼</span><strong>Slow mornings<br>and no byes.</strong><small>Tap to flip ↗</small></span><span class="dream-face dream-back"><span class="dream-no"></span><span class="dream-symbol">✦</span><strong>A slow morning,<br>side by side.</strong><span class="dream-detail">A lovely morning, some tea with warm hugs🫂🥰, nowhere urgent to be, and the quiet comfort of sharing the same room</span><small>Tap to turn back ↶</small></span></span></button>
+  <button class="dream-card" aria-pressed="false" aria-label="Flip card: Travel with you" data-title="An adventure for two" data-detail="Pick a place neither of us knows well. Get a little lost, laugh about it, find something beautiful, and make it ours🥰❤️"><span class="dream-card-inner"><span class="dream-face dream-front"><span class="dream-no">03 / THE ADVENTURE</span><span class="dream-symbol">✧</span><strong>An adventure<br>with you.</strong><small>Tap to flip ↗</small></span><span class="dream-face dream-back"><span class="dream-no"></span><span class="dream-symbol">✦</span><strong>A little adventure<br>for two.</strong><span class="dream-detail">Pick a place neither of us knows well. Get a little lost, laugh about it, find something beautiful, and make it ours🥰❤️</span><small>Tap to turn back ↶</small></span></span></button>
+  <button class="dream-card" aria-pressed="false" aria-label="Flip card: One table, one shared sky" data-title="A celebration in one time zone" data-detail="One table, two smiles, all the stories we saved up, and to enjoy every litte cute moments🥹🫂🧿"><span class="dream-card-inner"><span class="dream-face dream-front"><span class="dream-no">04 / THE CELEBRATION</span><span class="dream-symbol">❋</span><strong>One table.<br>One shared sky.</strong><small>Tap to flip ↗</small></span><span class="dream-face dream-back"><span class="dream-no"></span><span class="dream-symbol">✦</span><strong>A celebration<br>in one time zone.</strong><span class="dream-detail">One table, two smiles, all the stories we saved up, and to enjoy every litte cute moments🥹🫂🧿</span><small>Tap to turn back ↶</small></span></span></button>
+ </div>
+</section>
+<section class="content-section letter-section"><div class="section-top reveal"><div class="section-index">08 / A notes</div><div><h2 class="section-title">For Us<br>we are becoming</h2><p class="section-desc">A little promise, written today and saved for the next chapter, a reminder of what we're building together🥰❤️</p></div></div><div class="letter-card reveal"><div class="letter-top"><span>Love letter❤️ </span><span> 04.01.2027</span></div><h3>Dear Chettuu 🥰❤️</h3><p>Wishing you a Happieee New Year Inba ma🥰🫂 Lets celebrate this new year as lovers💕🙈🥰 And next 4th day our 1st love year anniversary 😍❤️✨️ Double happiness 🥰💃🏻🧿 
+   <br>
+   Intha one year la niraiya nadanthuruku Chettuu, enoda ela days laiyum nee irunthuruka ma🫂❤️✨️Inime kuda irupa thango i knw🥹🫂🧿 evolo sogama irunthalum nee yenna samathanam pani happy ah paathukuta chettuu 🥹🧿 me so lucky because of you 😍🫂❤️ 
+   <br> 
+   2026 la niraiya changes pattuuu enakula, life azhaga maarunathula periya part unthu dhan thango🥰🫂❤️ Happy to share my life with youu chettuu 😍😍😍😍🥰🫂
+   <br>
+   Thankss chettuu 🥹🧿🫂❤️
+   <br>
+   I love you Inba ma ❤️🥰 ummahhhhhh💋💋💋💋💋💋💋🥰❤️
+   <br>
+   Niraiya solanum nu thonum thango, but niraiya naal pesa mudiyatha situation 🥹 ela time um yenna purinchipa, enakaga wait paniruka🥹🫂🧿 thankss pattuuu ma❤️✨️
+   <br> 
+   Romba romba love vachirukan thango🙈❤️ I love you Inba ma 🥰🫂❤️✨️ Ummahhhhhhh 💋💋💋💋💋💋💋💋💋🥰🫂
+   <br>
+   2027 laiyum nee enkuda irupa 🥰🫴🏻 unga kuda life azhaga iruku thango hope we will meet soon in this year😍🫂 waiting to hold you 🥰🫳🏻🫂
+   <br>
+   
+   Love you pattuuu ma 😍🫂❤️</p><div class="letter-sign">With all my love,<br>Piriyamanaval ♡</div><button class="letter-btn" id="future-btn">The little promise</button><div class="future-message" id="future-message">Wherever we are, when this opens, I hope we are a little closer than we were today. Until then, keep choosing us🫂🏃🏻‍♀️❤️ and I will 🥹🫂🧿❤️</div></div></section>
+</main>
+
+<section class="bouquet-gift" id="bouquet-gift">
+ <div class="bouquet-opening" aria-live="polite"><div class="bouquet-opening-line" id="bouquet-opening-line"><span class="type-caret"></span></div></div>
+ <div class="bouquet-heading">
+  <span class="kicker">A LITTLE BOUQUET, JUST FOR YOU</span>
+  <h2>Flowers for you,<br><em>from miles away.</em></h2>
+  <p>I couldn't place these roses in your hands just yet, so I made them bloom here — with a little secret waiting on their ribbon🥹🫂🧿</p>
+ </div>
+ <div class="bouquet-stage" id="bouquet-stage" role="button" tabindex="0" aria-label="Tap to watch the rose bouquet bloom again">
+  <svg class="bouquet-art" viewBox="0 0 600 610" role="img" aria-label="A florist-style hand bouquet of ten layered pink and ivory roses, wrapped with a champagne ribbon">
+   <defs>
+    <radialGradient id="pinkPetalReal" cx="30%" cy="18%" r="88%"><stop stop-color="#fff0ec"/><stop offset=".24" stop-color="#f9b2c2"/><stop offset=".55" stop-color="#e96e96"/><stop offset=".82" stop-color="#b93668"/><stop offset="1" stop-color="#702342"/></radialGradient>
+    <radialGradient id="pinkInnerReal" cx="28%" cy="18%"><stop stop-color="#ffe6e8"/><stop offset=".42" stop-color="#f18aa8"/><stop offset="1" stop-color="#9e2d5a"/></radialGradient>
+    <radialGradient id="ivoryPetalReal" cx="28%" cy="18%"><stop stop-color="#fffef4"/><stop offset=".35" stop-color="#f8e7d0"/><stop offset=".72" stop-color="#e7c29e"/><stop offset="1" stop-color="#a97863"/></radialGradient>
+    <radialGradient id="ivoryInnerReal" cx="28%" cy="18%"><stop stop-color="#fffdf0"/><stop offset=".55" stop-color="#f1d5b0"/><stop offset="1" stop-color="#bd8b70"/></radialGradient>
+    <linearGradient id="realLeaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a8b47a"/><stop offset=".48" stop-color="#617d50"/><stop offset="1" stop-color="#354c38"/></linearGradient>
+    <linearGradient id="wrapReal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0e4"/><stop offset=".45" stop-color="#dca6a3"/><stop offset="1" stop-color="#8e4b61"/></linearGradient>
+    <linearGradient id="satinReal" x1="0" y1="0" x2="1" y2=".2"><stop stop-color="#9d674d"/><stop offset=".2" stop-color="#f6d59b"/><stop offset=".42" stop-color="#fff0c9"/><stop offset=".65" stop-color="#c58b5e"/><stop offset=".86" stop-color="#f4d19a"/><stop offset="1" stop-color="#986047"/></linearGradient>
+    <g id="realPinkRose" class="rose-pink">
+ <g class="outer-petals">
+  <path class="rose-petal" d="M0 4C-19 2-30-13-26-30C-23-44-8-51 2-40C12-49 27-42 29-27C31-11 17 2 0 4Z"/>
+  <path class="rose-petal" d="M0 4C-19 2-30-13-26-30C-23-44-8-51 2-40C12-49 27-42 29-27C31-11 17 2 0 4Z" transform="rotate(60)"/>
+  <path class="rose-petal" d="M0 4C-19 2-30-13-26-30C-23-44-8-51 2-40C12-49 27-42 29-27C31-11 17 2 0 4Z" transform="rotate(120)"/>
+  <path class="rose-petal" d="M0 4C-19 2-30-13-26-30C-23-44-8-51 2-40C12-49 27-42 29-27C31-11 17 2 0 4Z" transform="rotate(180)"/>
+  <path class="rose-petal" d="M0 4C-19 2-30-13-26-30C-23-44-8-51 2-40C12-49 27-42 29-27C31-11 17 2 0 4Z" transform="rotate(240)"/>
+  <path class="rose-petal" d="M0 4C-19 2-30-13-26-30C-23-44-8-51 2-40C12-49 27-42 29-27C31-11 17 2 0 4Z" transform="rotate(300)"/>
+ </g>
+ <g transform="scale(.72)">
+  <path class="rose-inner-petal" d="M0 3C-16-2-22-15-15-29C-8-42 5-40 11-28C21-25 23-11 14-2C8 5 2 6 0 3Z"/>
+  <path class="rose-inner-petal" d="M0 3C-16-2-22-15-15-29C-8-42 5-40 11-28C21-25 23-11 14-2C8 5 2 6 0 3Z" transform="rotate(72)"/>
+  <path class="rose-inner-petal" d="M0 3C-16-2-22-15-15-29C-8-42 5-40 11-28C21-25 23-11 14-2C8 5 2 6 0 3Z" transform="rotate(144)"/>
+  <path class="rose-inner-petal" d="M0 3C-16-2-22-15-15-29C-8-42 5-40 11-28C21-25 23-11 14-2C8 5 2 6 0 3Z" transform="rotate(216)"/>
+  <path class="rose-inner-petal" d="M0 3C-16-2-22-15-15-29C-8-42 5-40 11-28C21-25 23-11 14-2C8 5 2 6 0 3Z" transform="rotate(288)"/>
+ </g>
+ <path class="rose-core" d="M-10 4C-20-7-9-22 4-19C18-16 20 0 9 10C-2 19-16 10-12 0C-9-8 1-10 7-4C11 1 7 7 2 7"/>
+ <path class="rose-core-highlight" d="M-8 2C-15-7-7-17 3-15C12-13 14-2 7 5"/>
+</g>
+<g id="realIvoryRose" class="rose-ivory">
+ <g class="outer-petals">
+  <path class="rose-petal" d="M0 4C-19 2-30-13-26-30C-23-44-8-51 2-40C12-49 27-42 29-27C31-11 17 2 0 4Z"/>
+  <path class="rose-petal" d="M0 4C-19 2-30-13-26-30C-23-44-8-51 2-40C12-49 27-42 29-27C31-11 17 2 0 4Z" transform="rotate(60)"/>
+  <path class="rose-petal" d="M0 4C-19 2-30-13-26-30C-23-44-8-51 2-40C12-49 27-42 29-27C31-11 17 2 0 4Z" transform="rotate(120)"/>
+  <path class="rose-petal" d="M0 4C-19 2-30-13-26-30C-23-44-8-51 2-40C12-49 27-42 29-27C31-11 17 2 0 4Z" transform="rotate(180)"/>
+  <path class="rose-petal" d="M0 4C-19 2-30-13-26-30C-23-44-8-51 2-40C12-49 27-42 29-27C31-11 17 2 0 4Z" transform="rotate(240)"/>
+  <path class="rose-petal" d="M0 4C-19 2-30-13-26-30C-23-44-8-51 2-40C12-49 27-42 29-27C31-11 17 2 0 4Z" transform="rotate(300)"/>
+ </g>
+ <g transform="scale(.72)">
+  <path class="rose-inner-petal" d="M0 3C-16-2-22-15-15-29C-8-42 5-40 11-28C21-25 23-11 14-2C8 5 2 6 0 3Z"/>
+  <path class="rose-inner-petal" d="M0 3C-16-2-22-15-15-29C-8-42 5-40 11-28C21-25 23-11 14-2C8 5 2 6 0 3Z" transform="rotate(72)"/>
+  <path class="rose-inner-petal" d="M0 3C-16-2-22-15-15-29C-8-42 5-40 11-28C21-25 23-11 14-2C8 5 2 6 0 3Z" transform="rotate(144)"/>
+  <path class="rose-inner-petal" d="M0 3C-16-2-22-15-15-29C-8-42 5-40 11-28C21-25 23-11 14-2C8 5 2 6 0 3Z" transform="rotate(216)"/>
+  <path class="rose-inner-petal" d="M0 3C-16-2-22-15-15-29C-8-42 5-40 11-28C21-25 23-11 14-2C8 5 2 6 0 3Z" transform="rotate(288)"/>
+ </g>
+ <path class="rose-core" d="M-10 4C-20-7-9-22 4-19C18-16 20 0 9 10C-2 19-16 10-12 0C-9-8 1-10 7-4"/>
+ <path class="rose-core-highlight" d="M-8 2C-15-7-7-17 3-15C12-13 14-2 7 5"/>
+</g>
+   </defs>
+   <ellipse class="bouquet-glow" cx="300" cy="260" rx="230" ry="210"/>
+   <!-- Paper cone and inner folds -->
+   <g class="bouquet-paper">
+    <path d="M118 300Q74 370 171 548Q300 590 429 548Q526 370 482 300Q405 350 300 350Q195 350 118 300Z" fill="url(#wrapReal)" stroke="#f6d9c9" stroke-width="2.4"/>
+    <path d="M118 300Q205 374 300 376Q395 374 482 300L435 475Q300 523 165 475Z" fill="#fff2e5" opacity=".22"/>
+    <path d="M135 318Q212 390 300 397Q388 390 465 318" fill="none" stroke="#fff5e7" stroke-width="3" opacity=".55"/>
+    <path d="M166 345L300 550L434 345" fill="none" stroke="#fff4e6" stroke-width="2.3" opacity=".52"/>
+    <path d="M194 376Q300 430 406 376" fill="none" stroke="#a45c6c" stroke-width="1.5" opacity=".25"/>
+   </g>
+   <!-- Stems converge naturally into the hand-tied base -->
+   <g>
+    <path class="bouquet-stem" d="M300 472Q232 340 145 195"/><path class="bouquet-stem" d="M300 472Q258 310 205 145"/><path class="bouquet-stem" d="M300 472Q286 295 278 120"/><path class="bouquet-stem" d="M300 472Q330 300 365 137"/><path class="bouquet-stem" d="M300 472Q370 335 455 205"/>
+    <path class="bouquet-stem" d="M300 472Q205 375 130 270"/><path class="bouquet-stem" d="M300 472Q395 375 470 270"/><path class="bouquet-stem" d="M300 472Q245 385 215 285"/><path class="bouquet-stem" d="M300 472Q355 385 390 285"/>
+    <path class="bouquet-leaf l1" d="M257 407Q174 355 156 393Q196 438 257 407Z"/><path class="bouquet-leaf l2" d="M343 402Q425 345 448 384Q407 430 343 402Z"/>
+    <path class="bouquet-leaf l3" d="M205 334Q124 287 112 323Q153 363 205 334Z"/><path class="bouquet-leaf l4" d="M395 330Q476 279 490 316Q450 359 395 330Z"/>
+    <path class="bouquet-leaf l5" d="M250 326Q190 258 160 286Q191 344 250 326Z"/><path class="bouquet-leaf l6" d="M350 315Q405 245 440 274Q409 335 350 315Z"/>
+    <path class="bouquet-leaf l7" d="M286 385Q225 325 199 358Q231 408 286 385Z"/><path class="bouquet-leaf l8" d="M314 380Q375 318 402 350Q370 405 314 380Z"/>
+    <path class="bouquet-leaf l9" d="M172 270Q110 235 101 265Q133 299 172 270Z"/><path class="bouquet-leaf l10" d="M428 270Q490 230 500 260Q466 298 428 270Z"/>
+   </g>
+   <!-- Ten roses: broad florist silhouette, large focal blooms in the middle -->
+   <g class="rose-bloom r1" transform="translate(160 205) scale(.92)"><use href="#realPinkRose"/></g>
+   <g class="rose-bloom r2" transform="translate(225 150) scale(1.04)"><use href="#realIvoryRose"/></g>
+   <g class="rose-bloom r3" transform="translate(300 130) scale(1.18)"><use href="#realPinkRose"/></g>
+   <g class="rose-bloom r4" transform="translate(375 153) scale(1.06)"><use href="#realIvoryRose"/></g>
+   <g class="rose-bloom r5" transform="translate(440 210) scale(.94)"><use href="#realPinkRose"/></g>
+   <g class="rose-bloom r6" transform="translate(130 286) scale(.88)"><use href="#realIvoryRose"/></g>
+   <g class="rose-bloom r7" transform="translate(218 278) scale(1.08)"><use href="#realPinkRose"/></g>
+   <g class="rose-bloom r8" transform="translate(300 270) scale(1.22)"><use href="#realIvoryRose"/></g>
+   <g class="rose-bloom r9" transform="translate(385 282) scale(1.08)"><use href="#realPinkRose"/></g>
+   <g class="rose-bloom r10" transform="translate(470 286) scale(.88)"><use href="#realIvoryRose"/></g>
+   <!-- Hand-tied champagne satin bow with folded tails -->
+   <g class="bouquet-bow" transform="translate(300 470)">
+    <path d="M-8-4C-57-67-111-67-112-28C-114 4-68 24-10 15Q-29-3-8-4Z" fill="url(#satinReal)" stroke="#9b694d" stroke-width="2"/>
+    <path d="M8-4C57-67 111-67 112-28C114 4 68 24 10 15Q29-3 8-4Z" fill="url(#satinReal)" stroke="#9b694d" stroke-width="2"/>
+    <path d="M-5 10Q-30 72-76 120Q-27 105 4 26Z" fill="url(#satinReal)" stroke="#9b694d" stroke-width="2"/>
+    <path d="M5 10Q30 72 76 120Q27 105-4 26Z" fill="url(#satinReal)" stroke="#9b694d" stroke-width="2"/>
+    <path d="M-80-28Q-45-45-15-10M80-28Q45-45 15-10" fill="none" stroke="#fff0c9" stroke-width="4" opacity=".65" stroke-linecap="round"/>
+    <ellipse rx="18" ry="15" fill="url(#satinReal)" stroke="#946247" stroke-width="2"/><ellipse rx="5" ry="4" fill="#fff1c9" opacity=".9"/>
+   </g>
+   <!-- Gold foliage, glints and occasional floating hearts -->
+   <g fill="none" stroke="#d6b16d" stroke-width="2" opacity=".85"><path d="M120 340Q85 275 105 220M480 340Q515 275 495 220"/><path d="M104 260l-19-12m26 38-22-2m397-24 19-12m-26 38 22-2"/></g>
+   <g class="bouquet-sparkle"><path d="M85 185l5 13 13 5-13 5-5 13-5-13-13-5 13-5Z"/></g><g class="bouquet-sparkle"><path d="M515 170l4 10 10 4-10 4-4 10-4-10-10-4 10-4Z"/></g><g class="bouquet-sparkle"><path d="M95 385l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z"/></g><g class="bouquet-sparkle"><path d="M505 390l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z"/></g>
+   <g class="bouquet-heart"><path d="M100 300C78 280 62 305 100 337C138 305 122 280 100 300Z"/></g><g class="bouquet-heart"><path d="M500 300C478 280 462 305 500 337C538 305 522 280 500 300Z"/></g>
+  </svg>
+ </div>
+ <div class="bouquet-tag-wrap"><button class="secret-tag" id="secret-tag" aria-haspopup="dialog" aria-controls="secret-letter" aria-expanded="false"><span class="tag-heart">♡</span><span class="tag-kicker">A ribbon tied with love</span><strong>A secret message ♡</strong><small>Untie your surprise · tap to open</small></button></div>
+ <p class="bouquet-caption">A little love, wrapped in roses.</p>
+ <p class="bouquet-replay-hint">Tap the bouquet to watch every rose bloom again ✦</p>
+</section>
+<div class="secret-letter-overlay" id="secret-letter" aria-hidden="true"><div class="secret-letter-card" role="dialog" aria-modal="true" aria-labelledby="secret-letter-title"><button class="secret-letter-close" id="secret-letter-close" aria-label="Close secret message">×</button><span class="letter-kicker">A notes into your flowers</span><h3 id="secret-letter-title">My Love Inba, </h3><p>You are the most precious person came into my life and made all my days beautiful and blossom❤️🧿 Enna avlo happy ah, paasama paathukura maa neenu 🥹❤️🫂 Feeling so so blessed 🫂💕 Nee en kooda irukurathe enaku epovume avlo thairiyama irukkum chettuu🫂 Daily enaku roses kudupinga 🙈💗 adha receive pannumbodhu avlo happy ah irukkum😍❤️🫴🏻 I love you so much, Inba ma 😍😍😍🫂❤️ Evlo thoorathula irundhalum, neega en pakathula irukura maariye feel panna vaikureenga chettuu 🥹🫂 Thank you so much Pattuuu ma 🥰 Hope this distance ends soon, and nerula ungalukku flowers tharen, thangoo 🥳❤️✨Ummaahhh 💋🥰🧿 Happy New Year, and happy first love anniversary, my love😍🫂❤️ </p><div class="secret-sign">Yours,<br>Shivanandhini ♡</div><span class="secret-seal">✦</span></div></div>
+
+<section class="finale-section" id="finale">
+ <div class="finale-aura"></div><div class="finale-content reveal">
+  <span class="finale-eyebrow">INBA</span><div class="finale-star">✦</div>
+  <h2>I will keep choosing you<br><em>again and again...</em></h2>
+  <p>I will always find my way to you🥰❤️<br>In every year, in every version of tomorrow🥹🫂🧿</p>
+  <button class="surprise-button" id="surprise-button">There's one more thing <span>♡</span></button>
+ </div>
+</section>
+<div class="surprise-modal" id="surprise-modal" aria-hidden="true">
+ <div class="surprise-backdrop" id="surprise-backdrop"></div>
+ <div class="surprise-card" role="dialog" aria-modal="true" aria-labelledby="surprise-title">
+  <button class="surprise-close" id="surprise-close" aria-label="Close">×</button>
+  <div class="surprise-flower">✿</div><span class="finale-eyebrow">A LITTLE SECRET FOR YOU</span>
+  <h2 id="surprise-title">Inbakumar,</h2>
+  <p id="surprise-message">Out of all the beautiful things this world could bring, I'm grateful that somehow, it brought me to you.</p>
+  <div class="surprise-sign">Always yours,<br><i>Shivanandhini ♡</i></div>
+  <button class="surprise-again" id="surprise-again">Another little note ↗</button>
+ </div>
+</div>
+<footer><div class="heart">♡</div><h2>In every time zone,<br>in every new year — still you.</h2><p>Made with love · Shivanandhini ♡ Inbakumar · 04.01.2027</p></footer><div class="toast" id="toast" role="status"></div>
+<script>
+const $=s=>document.querySelector(s);const intro=$('#intro');
+$('#enter-btn').addEventListener('click',()=>{intro.classList.add('opening');document.body.classList.add('entered');$('#enter-btn').disabled=true;setTimeout(()=>intro.classList.add('hide'),1450);setTimeout(()=>intro.remove(),2300);});
+// Colour theme is intentionally session-only; nothing is stored or uploaded.
+$('#theme-btn').addEventListener('click',()=>{const light=document.documentElement.dataset.theme!=='light';document.documentElement.dataset.theme=light?'light':'dark';$('#theme-btn').textContent=light?'☾':'☼ ';document.querySelector('meta[name="theme-color"]').content=light?'#fff3e4':'#260d1b'});
+$('#menu-btn').addEventListener('click',()=>$('#navlinks').classList.toggle('open'));document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>$('#navlinks').classList.remove('open')));
+// Ambient starfield and floating blossoms.
+const particles=$('#particles');for(let i=0;i<95;i++){let s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*5+'s';s.style.animationDuration=2+Math.random()*5+'s';particles.append(s)}
+function petal(){let p=document.createElement('i');p.className='petal';p.style.left=Math.random()*100+'%';p.style.setProperty('--drift',((Math.random()-.5)*230)+'px');p.style.setProperty('--spin',((Math.random()-.5)*900)+'deg');p.style.animationDuration=14+Math.random()*14+'s';particles.append(p);setTimeout(()=>p.remove(),29000)}for(let i=0;i<18;i++)setTimeout(petal,i*500);setInterval(petal,1450);
+// Two live countdowns: New Year 2027 and our anniversary, both in India Standard Time.
+const milestones=[['2027-01-01T00:00:00+05:30','ny'],['2027-01-04T00:00:00+05:30','ann']];function updateCountdowns(){const now=Date.now();for(const [date,prefix] of milestones){let diff=Math.max(0,new Date(date).getTime()-now);let values=[Math.floor(diff/86400000),Math.floor(diff%86400000/3600000),Math.floor(diff%3600000/60000),Math.floor(diff%60000/1000)];['days','hours','minutes','seconds'].forEach((unit,i)=>{const el=$(`#${prefix}-${unit}`);if(el)el.textContent=prefix==='ny'&&unit==='days'?values[i]:String(values[i]).padStart(2,'0')});}}updateCountdowns();setInterval(updateCountdowns,1000);
+// Interactive January calendar.
+const grid=$('#days-grid'),offset=new Date(2027,0,1).getDay();for(let i=0;i<offset;i++){let b=document.createElement('span');b.className='day blank';grid.append(b)}for(let d=1;d<=31;d++){let b=document.createElement('button');b.className='day'+(d===4?' special':'');b.textContent=d;b.setAttribute('aria-label',d===4?'January 4, our anniversary':`January ${d}`);b.addEventListener('click',()=>toast(d===4?'Our day. Always our day. ♡':`January ${d} — another little page in our year.`));grid.append(b)}
+// Revealable notes, all self-contained in this file.
+const notes=[['Your smile','Nee sirukura apo avolo cute ah irukum chettuu 🥰❤️ your smile has a power to make me happy, blushy🫣❤️✨️ and to complete my day🥰🫂❤️'],['My safe place','You are everything to me🥹🫂 Evolo happiness or sogama irunthalum unta dhan vara thonum ma🫂🏃🏻‍♀️❤️ You make me feel so comfortable and safe🥹🫂🧿'],['A tiny reminder','Take care of your Health🥰 Time ku crt ah sapudanum🥰🫂 take plenty of water, apo apo sugar um eduthukalaam thapu ila😁❤️✨️ and Remember Im there and waiting for you everyday🥰'],['My favourite notification','You are my first message in the morning and my last message at night🫂❤️✨️ Every time your name pops up makes me smile and blush😍❤️ No matter how busy our days, lets always have a little time for each other 🫴🏻❤️🫂.'],['The distance','I wish this distance will be end soon🥰🫂❤️and I hope every passing day, we are one step closer to being together😍💗 Until then, lets keep loving, waiting, and choosing each other every single day❤️🫂'],['My choice','You are the only one I want to be my side in this life🥹🫂❤️ Choosing you was the best decision in my life❤️✨️ I love you so much Inba ma 🥰❤️✨'],['Our silly side','Thank you for making ordinary conversations as my favourite part of the days🥹🫂🧿'],['A little wish','I hope this year brings us more laughter, more love, and a real hug that lasts forever🫂🏃🏻❤️']];
+notes.forEach((n,i)=>{let b=document.createElement('button');b.className='note';b.setAttribute('aria-expanded','false');b.innerHTML=`<span class="num">NOTE ${String(i+1).padStart(2,'0')}</span><span class="icon">✧</span><strong>${n[0]}</strong><p>${n[1]}</p>`;b.addEventListener('click',()=>{let open=b.classList.toggle('open');b.setAttribute('aria-expanded',String(open))});$('#note-grid').append(b)});
+// Live clocks. New York is the default US zone and can be changed above.
+function updateClocks(){const now=new Date();for(const [id,zone,dateId] of [['#india-time','Asia/Kolkata','#india-date'],['#usa-time','America/New_York','#usa-date']]){$(id).textContent=new Intl.DateTimeFormat('en-US',{timeZone:zone,hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:true}).format(now);$(dateId).textContent=new Intl.DateTimeFormat('en-US',{timeZone:zone,weekday:'long',month:'short',day:'numeric'}).format(now)}}updateClocks();setInterval(updateClocks,1000);
+$('#future-btn').addEventListener('click',()=>{let open=$('#future-message').classList.toggle('show');$('#future-btn').textContent=open?'Fold the promise':'Unfold the little promise'});
+let toastTimer;function toast(msg){let t=$('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),2400)}
+
+
+// Flip the future-dream cards in place; opening another closes the previous one.
+document.querySelectorAll('.dream-card').forEach(card=>card.addEventListener('click',()=>{
+ const wasFlipped=card.classList.contains('is-flipped');
+ document.querySelectorAll('.dream-card').forEach(c=>{c.classList.remove('is-flipped');c.setAttribute('aria-pressed','false')});
+ if(!wasFlipped){card.classList.add('is-flipped');card.setAttribute('aria-pressed','true');burstAt(card)}
+}));
+
+// Hide the navigation while moving down; bring it back on upward movement and at page top.
+const siteNav=$('.nav');let previousScroll=window.scrollY;let navTick=false;
+function syncNavigation(){const current=window.scrollY;const delta=current-previousScroll;
+ if(current<=24){siteNav.classList.remove('nav-hidden');siteNav.classList.add('nav-visible');siteNav.classList.remove('nav-scrolled')}
+ else{siteNav.classList.add('nav-scrolled');if(delta>5&&current>120){siteNav.classList.add('nav-hidden');siteNav.classList.remove('nav-visible')}
+ else if(delta<-5){siteNav.classList.remove('nav-hidden');siteNav.classList.add('nav-visible')}}
+ previousScroll=current;navTick=false}
+window.addEventListener('scroll',()=>{if(!navTick){window.requestAnimationFrame(syncNavigation);navTick=true}},{passive:true});
+
+
+
+// Interactive constellation: each star reveals a personal note.
+document.querySelectorAll('.constellation-star').forEach(star=>star.addEventListener('click',()=>{
+ document.querySelectorAll('.constellation-star').forEach(s=>s.classList.remove('active'));
+ star.classList.add('active');$('#constellation-message').textContent=star.dataset.message;burstAt(star);
+}));
+function burstAt(target){
+ const rect=target.getBoundingClientRect();
+ for(let i=0;i<18;i++){
+  const bit=document.createElement('i');bit.className='spark-burst';bit.textContent=['✦','♡','✧'][i%3];
+  bit.style.left=(rect.left+rect.width/2)+'px';bit.style.top=(rect.top+rect.height/2)+'px';
+  bit.style.setProperty('--dx',(Math.cos(i*Math.PI/9)*(35+Math.random()*70))+'px');
+  bit.style.setProperty('--dy',(Math.sin(i*Math.PI/9)*(35+Math.random()*70))+'px');
+  document.body.append(bit);setTimeout(()=>bit.remove(),1100);
+ }
+}
+const surpriseNotes=[
+ 'Life la ungala maari oru person kidaika naan romba lucky and blessed chettuu, thanks for being with me all the time pattuu ma love youu🥹🫂❤️',
+ 'I wish we will meet soon, and lets have endless talk🥳🫂✨',
+ 'This 2027 will be ours🥰🤍Happy to start with youu chettuuu😍😍😍',
+ 'Ithuku aprm evolo time zone maarunalum paravala namba manage panikalaam nu hope kuduthiga but I miss youu so muchh🥹🫂❤️',
+ 'Oru Naal namba onnah ukkanthu pesalaam pattuu intha 2026 (365 days) how we tacked this long distance, its really hard, but managed becoz of You only YOU🥹🫂💕 '
+];
+let surpriseIndex=0;const modal=$('#surprise-modal');
+function openSurprise(){modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';}
+function closeSurprise(){modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';}
+$('#surprise-button').addEventListener('click',()=>{surpriseIndex=0;$('#surprise-message').textContent=surpriseNotes[surpriseIndex];openSurprise();});
+$('#surprise-close').addEventListener('click',closeSurprise);$('#surprise-backdrop').addEventListener('click',closeSurprise);
+$('#surprise-again').addEventListener('click',()=>{surpriseIndex=(surpriseIndex+1)%surpriseNotes.length;$('#surprise-message').textContent=surpriseNotes[surpriseIndex];});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('open'))closeSurprise();});
+
+
+// The bouquet scene: type the opening line, then reveal the hand-tied roses.
+const bouquetSection=$('#bouquet-gift'),bouquetStage=$('#bouquet-stage'),openingLine=$('#bouquet-opening-line');
+function typeOpening(){const prefix='Now:',rest=' I can\'t afford roses.',full=prefix+rest;let i=0;openingLine.innerHTML='<span class=\"type-caret\"></span>';const timer=setInterval(()=>{i++;const a=full.slice(0,Math.min(i,prefix.length));const b=full.slice(prefix.length,i);openingLine.innerHTML=(a?'<span class=\"she\">'+a+'</span>':'')+(b?'<span class=\"gold-words\">'+b+'</span>':'')+'<span class=\"type-caret\"></span>';if(i>=full.length){clearInterval(timer);setTimeout(()=>{openingLine.innerHTML='<span class=\"gold-words\">Meanwhile Me:</span>';setTimeout(()=>{bouquetSection.classList.add('show-bouquet');startBloom();},850);},1550);}},42);}
+function startBloom(){bouquetSection.classList.remove('replay-reset','blooming');void bouquetSection.offsetWidth;bouquetSection.classList.add('blooming');}
+let bouquetStarted=false;
+const bouquetObserver=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting&&!bouquetStarted){bouquetStarted=true;typeOpening();bouquetObserver.disconnect();}})},{threshold:.18});
+bouquetObserver.observe(bouquetSection);
+function replayBouquet(){bouquetSection.classList.add('replay-reset');bouquetSection.classList.remove('blooming');void bouquetSection.offsetWidth;bouquetSection.classList.add('blooming');setTimeout(()=>bouquetSection.classList.remove('replay-reset'),5800);}
+bouquetStage.addEventListener('click',replayBouquet);
+bouquetStage.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();replayBouquet();}});
+// The bouquet's ribbon tag opens a softly unfolding private note.
+const secretOverlay=$('#secret-letter'),secretTag=$('#secret-tag');
+function openSecretLetter(){secretOverlay.classList.add('open');secretOverlay.setAttribute('aria-hidden','false');secretTag.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';$('#secret-letter-close').focus();}
+function closeSecretLetter(){secretOverlay.classList.remove('open');secretOverlay.setAttribute('aria-hidden','true');secretTag.setAttribute('aria-expanded','false');document.body.style.overflow='';secretTag.focus();}
+secretTag.addEventListener('click',openSecretLetter);
+$('#secret-letter-close').addEventListener('click',closeSecretLetter);
+secretOverlay.addEventListener('click',e=>{if(e.target===secretOverlay)closeSecretLetter()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&secretOverlay.classList.contains('open'))closeSecretLetter();});
+
+// Gentle scroll reveals.
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body></html>
